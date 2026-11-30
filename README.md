@@ -6,6 +6,8 @@
 
 **使用公开 Skill**　把仓库里的 `skills/me-agent` 文件夹复制到 `~/.codex/skills/`，在 Codex 新聊天里输入「用 $me-agent 和我聊聊」。例如可以问「只有半天，你会先改图标，还是先找一个人试用？」[下载完整 Skill ZIP](dist/me-agent-skill.zip) · [查看 Skill 全文](skills/me-agent/SKILL.md)
 
+**项目起源**　2026 年 11 月最初的构想从“未来能不能和过去的自己对话”出发，随后定下了用本人真实选择检验分身的十天实验计划。[读原始构想与早期计划](PROJECT-HISTORY.md)
+
 ## 技术实现
 
 小屋运行在 Qoder Sites 上。浏览器用 JavaScript 和 Canvas 绘制像素房间，聊天请求交给 Deno 服务端函数。公开 Skill 可以独立运行，由使用它的模型负责组织回答。两端共用一份公开资料和同一套检索代码。
