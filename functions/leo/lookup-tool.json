@@ -2,7 +2,7 @@
   "type": "function",
   "function": {
     "name": "lookup",
-    "description": "查询真实片单、歌单、按小时汇总的设备活动或当前模拟小屋状态（scene）。仅返回少量匹配记录。film_record 和 music_track 用准确作品名。没看过的片用 film_unseen，明确要求重温用 film_rewatch。music_best 的顺序只用于列举，周榜和历史榜有排名。hour 需要 0 到 23 点。 遇到类似的订阅、排期、访谈或协商取舍用 decision；查日记里的历史选择或计划用 diary_choice。具体榜单名次传 rank，从 1 起，末名传 last。 微信回复或日常接话查 wechat；日记原句、取舍和计划查 journal；自评查 self_report；设备活动区间样本查 activity_sample。",
+    "description": "查询真实片单、歌单、按小时汇总的设备活动或当前模拟小屋状态（scene）。仅返回少量匹配记录。film_record 和 music_track 用准确作品名。没看过的片用 film_unseen，明确要求重温用 film_rewatch。music_best 的顺序只用于列举，周榜和历史榜有排名。hour 需要 0 到 23 点。 遇到类似的订阅、排期、访谈或协商取舍用 decision；查日记里的历史选择或计划用 diary_choice。具体榜单名次传 rank，从 1 起，末名传 last。 微信回复或日常接话查 wechat；日记原句、取舍和计划查 journal；自评查 self_report；设备活动区间样本查 activity_sample。 朋友说了什么、相似来信怎么接，优先 wechat_context；个人随笔、自述、自媒体脚本、产品构想查 writing；书名、读书感想或阅读批注查 reading，query 带书名或主题。 本人最近在忙什么、具体爱玩哪款游戏、游戏段位查 owner；scene 仅用于明确询问小屋画面。 跨源问题用 search 并传 kinds、query；实习复盘、产品构思查 experience；场景或年度歌单查 playlist。",
     "parameters": {
       "type": "object",
       "properties": {
@@ -23,7 +23,14 @@
             "wechat",
             "journal",
             "self_report",
-            "activity_sample"
+            "activity_sample",
+            "wechat_context",
+            "writing",
+            "reading",
+            "owner",
+            "search",
+            "experience",
+            "playlist"
           ]
         },
         "title": {
@@ -65,6 +72,13 @@
         "query": {
           "type": "string",
           "description": "用资料中可能出现的主题、来信意图或短语查原句，可再按 record_id 精确取回。"
+        },
+        "kinds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "search 可并查多个原文类别，如 experience、writing、journal、owner、wechat_context、reading、playlist。"
         }
       },
       "required": [
