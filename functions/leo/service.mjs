@@ -57,10 +57,9 @@ export async function handle(request, getKey, transport=fetch) {
       return error("请刷新小屋再发一次。",400);
     // A direct request for a known passage can use its archived wording.
     const personal = conversationEvidence(question,history);
-    const passage = question.match(/(?<![A-Za-z0-9])([PRX][a-f0-9]{12})(?![A-Za-z0-9])/);
+    const passage = question.match(/(?<![A-Za-z0-9])([A-Z][a-f0-9]{12}|(?:AS|[CDGU])\d{2,8})(?![A-Za-z0-9])/);
     if (passage && /原句|原话|原文|逐字|怎么写的|怎么回的/.test(question) && !/解释|为什么|怎么理解/.test(question)) {
-      const kind = {P:"writing", R:"reading", X:"wechat_context"}[passage[1][0]];
-      const row = data.memory[kind]?.find(item => item.id === passage[1]);
+      const {record:row} = lookup({kind:"search",record_id:passage[1]});
       if (!row) return json({answer:"这条我手头没有记录。", sources:[]});
       const answer = row.form.includes("可能经过润色") ? "愿景稿里写的是：“" + row.text + "”" : row.text;
       return json({answer, sources:/出处|来源/.test(question) ? [row.id + " · " + row.context] : []});

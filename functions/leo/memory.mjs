@@ -9,6 +9,10 @@ const aliases = [
   [/权衡|抉择|如何取舍/,"选择 取舍"],
   [/健身房|撸铁|练的时候/,"健身"],
   [/最近|忙啥|忙什么|近况/,"近期在做什么"],
+  [/放了几遍|听过几遍|播放次数/,"次数 历史播放榜 周播放榜"],
+  [/哪张唱片|收在哪张碟/,"专辑"],
+  [/基金|定期买入|投资记录/,"定投 计划"],
+  [/使用时长|屏幕时间/,"设备事件"],
   [/字太多|密密麻麻/,"文字太多"],
 ];
 function tokens(s) {
@@ -26,7 +30,7 @@ function groupIndex(rows,kind) {
   for (const row of rows) {
     if (row.form?.includes("非本人表达")) continue;
     ids.set(row.id,row);
-    const fields = kind === "wechat_context" ? [row.context.replace(/^[^：]*：/,"")] : [row.topic,row.context || "",row.text];
+    const fields = [row.topic, row.context || "", row.text];
     for (const term of tokens(fields.join(" "))) {
       if (!postings.has(term)) postings.set(term,[]);
       postings.get(term).push(row);
@@ -45,8 +49,12 @@ export function searchMemory(records,{kind="search",kinds,record_id,query,title}
     if (!Object.hasOwn(records,group)) continue;
     const list=records[group];
     if(!phrase && !record_id) {for(const row of list) topics.add(row.topic); continue;}
+    if (record_id) {
+      const record = list.find(row => row.id === record_id && !row.form?.includes("非本人表达"));
+      if (record) return {source:group, record, rows:[[record.id, record.topic, record.form, record.context, record.text].filter(Boolean).join(" · ")]};
+      continue;
+    }
     const {postings,ids}=groupIndex(list,group);
-    if(record_id) {const row=ids.get(record_id); if(row) hits.push({row,score:1});continue;}
     const book=group==="reading" ? phrase.match(/《([^》]+)》/u)?.[1] : null;
     const scores=new Map();
     for(const word of words) {
@@ -56,7 +64,7 @@ export function searchMemory(records,{kind="search",kinds,record_id,query,title}
       for(const row of matches) scores.set(row,(scores.get(row)||0)+weight);
     }
     for(const [row,base] of scores) {
-      if(book && !row.topic.includes(book) && !row.context?.includes("《"+book+"》")) continue;
+      if(book && !row.topic.includes(book) && !row.context?.includes("《"+book+"》") && !row.text.includes("《"+book+"》")) continue;
       const ctx=row.context || "";
       const exact=(group==="wechat_context"?ctx.replace(/^[^：]*：/,""):row.text).includes(phrase);
       const topicMatch=row.topic.length>=2 && phrase.includes(row.topic);
