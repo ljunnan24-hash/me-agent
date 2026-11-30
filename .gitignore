@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.zip
+*.qoder.site*
+__pycache__/
+private/
+node_modules/
+functions/leo/catalog-data.mjs

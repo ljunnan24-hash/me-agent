@@ -1,0 +1,14 @@
+{
+  "name": "me-agent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "prestart": "node tools/build.mjs",
+    "start": "node tools/serve.mjs",
+    "evaluate": "node tools/evaluate.mjs"
+  }
+}
