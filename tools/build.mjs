@@ -5,6 +5,7 @@ const at = file => new URL("../" + file, import.meta.url);
 const read = file => readFile(at(file), "utf8");
 const json = async file => JSON.parse(await read(file));
 await writeFile(at("functions/leo/memory.mjs"), await read("skills/me-agent/scripts/memory.mjs"));
+await writeFile(at("functions/leo/partner.mjs"), await read("skills/me-agent/scripts/partner.mjs"));
 const world = await json("public/world.json");
 const music = await json("data/music.json");
 const diary = await json("data/diary-excerpts.json");

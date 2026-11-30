@@ -1,4 +1,5 @@
 import {readFile} from "node:fs/promises";
+import {partnerAnswer} from "./partner.mjs";
 import {searchMemory} from "./memory.mjs";
 const load = async path=>JSON.parse(await readFile(new URL("../references/"+path,import.meta.url),"utf8"));
 const [scope, ...rest]=process.argv.slice(2);
@@ -13,4 +14,4 @@ for(const k of kinds) {
   records[k]=(await Promise.all(group.files.map(load))).flat();
 }
 const id=/^(?:[A-Z]{1,2}\d{2,8}|[A-Z][a-f0-9]{12})$/u.test(query);
-console.log(JSON.stringify(searchMemory(records,{kind:"search",kinds,...(id?{record_id:query}:{query})}),null,2));
+console.log(JSON.stringify((!id && partnerAnswer(records,query)) || searchMemory(records,{kind:"search",kinds,...(id?{record_id:query}:{query})}),null,2));

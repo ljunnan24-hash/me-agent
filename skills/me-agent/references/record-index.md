@@ -318,3 +318,7 @@
 - [活跃等 · 1–150](memory/device_record-archive-001.json)
 - [王者荣耀等 · 151–300](memory/device_record-archive-002.json)
 - [微信等 · 301–359](memory/device_record-archive-003.json)
+
+## 本人访谈与非飞书资料
+
+确定本人的偏好须有同主题的本人自述。访谈可以合并表达；当时的构想、对他人的建议、匿名来信、学习整理和书摘应各自保留原归属。未有依据的细节直接说没查到。本人访谈和理想型查 owner；定投初心查 experience。

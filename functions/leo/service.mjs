@@ -1,4 +1,5 @@
 import data from "./catalog-data.mjs";
+import {partnerAnswer} from "./partner.mjs";
 import {lookup, conversationEvidence} from "./catalog.mjs";
 
 const headers = {"Cache-Control":"no-store", "X-Content-Type-Options":"nosniff"};
@@ -74,6 +75,8 @@ export async function handle(request, getKey, transport=fetch) {
         return json({answer, sources: /出处|来源/.test(question) ? [record.id + " · " + record.text] : []});
       }
     }
+    const partner = partnerAnswer(data.memory, question, history);
+    if (partner) return json({answer:partner.answer, sources:/出处|来源|依据|原话/.test(question) ? partner.rows : []});
     const key = getKey();
     if (!key) return error("小屋聊天服务还没就绪。",503);
     const scene = "模拟 " + String(Math.floor(minute/60)).padStart(2,"0") + ":" + String(minute%60).padStart(2,"0") +
