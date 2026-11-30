@@ -76,7 +76,7 @@ export async function handle(request, getKey, transport=fetch) {
       }
     }
     const partner = partnerAnswer(data.memory, question, history);
-    if (partner) return json({answer:partner.answer, sources:/出处|来源|依据|原话/.test(question) ? partner.rows : []});
+    if (partner?.answer) return json({answer:partner.answer, sources:/出处|来源|依据|原话/.test(question) ? partner.rows : []});
     const key = getKey();
     if (!key) return error("小屋聊天服务还没就绪。",503);
     const scene = "模拟 " + String(Math.floor(minute/60)).padStart(2,"0") + ":" + String(minute%60).padStart(2,"0") +
@@ -87,17 +87,18 @@ export async function handle(request, getKey, transport=fetch) {
     if (intent === "activity") prompt += "\n访客点了本轮活动理由。模拟状态：" + scene;
     if (intent === "suggestion") prompt += "\n访客点了独立的推荐问题，按这个新问题答。";
     if (personal.length) prompt += "\n按本轮及前文找到了这些本人记录。逐项分清问题所问的游戏、历史段位和近期项目。按档案事实用自己的口气回答，只答问到的细节，不报编号。\n" + personal.join("\n");
+    if (partner?.rows.length) prompt += "\n以下访谈可供理解我的性格与相处习惯。针对眼前的问题自己作判断；对方若要核对原话，只引用记录实际说过的内容。\n" + partner.rows.join("\n");
     const messages = [{role:"system",content:prompt}];
     for (const t of history) messages.push({role:"user", content:t.question},{role:"assistant", content:t.answer});
     messages.push({role:"user",content:question});
     const wantsSources = /出处|来源|依据在哪|哪(?:篇|条)记录|原话吗|原句吗|真是你(?:写|说)的/.test(question);
-    const evidence = new Set(personal);
+    const evidence = new Set([...personal, ...(partner?.rows ?? [])]);
     const deadline = AbortSignal.timeout(55000);
     for (let step=0; step<3; step++) {
       const payload = {model:"deepseek-flash", messages, thinking:{type:"disabled"}, temperature:0.35, max_tokens:450};
       if (step < 2) {
         payload.tools = [data.tool];
-        if (step === 0 && !personal.length && /你.{0,8}(?:写过|做过|读过|玩过|喜欢|实习|怎么想)|读书|原话|批注|出处|歌单|复盘|草稿|哪(?:本|首|部|个游戏)/.test(question)) payload.tool_choice = "required";
+        if (step === 0 && !personal.length && !partner?.rows.length && /你.{0,8}(?:写过|做过|读过|玩过|喜欢|实习|怎么想)|读书|原话|批注|出处|歌单|复盘|草稿|哪(?:本|首|部|个游戏)/.test(question)) payload.tool_choice = "required";
       }
       const res = await transport("https://api.deepseek.com/chat/completions", {
         method:"POST", headers:{Authorization:"Bearer " + key,"Content-Type":"application/json"},
