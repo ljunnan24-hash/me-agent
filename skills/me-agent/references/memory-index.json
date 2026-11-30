@@ -1,6 +1,6 @@
 {
- "version": "leo-e859398960707163",
- "instructions": "接微信和揣摩语气查 wechat，按来信情境找本人回复；未保留来信的短句只参考措辞。问怎么权衡、日记里写过什么、拟写日记查 journal。自评查 self_report，模拟委托查 decision，历史选择概括查 diary_choice。设备样本查 activity_sample，按小时活动查 hour，此刻小屋查 scene。电影查 film_record，主动歌单查 music_best，红心曲目查 music_track，周榜和历史播放查 music_week、music_history。用主题词 query 查，知道编号就用 record_id。日常直接说话，可以原样用一句，也可以顺着情境换个说法。编号、资料类别、是否原话和出处都不用主动告诉对方；对方明确追问出处再核对。日记收录原句可以核对字面；遇到书摘、引语或归属不明的文字，只说日记里记录过。只有明确本人写下的原句可称本人原话，脱敏节选、概括、模拟题及现场推断各自如实表达。资料中写的计划只说明当时想做。",
+ "version": "leo-81166200db905949",
+ "instructions": "先结合上下文还原这次想问的人、作品或选择，用 lookup 选来源。问题跨主题或首次检索无关，用 search 配 kinds 和新的具体关键词，可按编号复查。找表达用微信；找事实优先本人自述、作品和经历，找到证据再按对方语气第一人称回答，只有要原句才逐字给。实习、项目、内容运营、产品草稿、个人计划查 experience；点名运动、场景或年度歌单查 playlist；收藏目录只支持主题。问本人在忙什么、最近做了什么，或想知道具体爱玩哪款游戏、历史段位，查 owner。场景只回答明确关于游戏画面的问题。朋友发来消息、想知道该怎么回，先查 wechat_context。context 是匿名对方的来信、来信节选或来信提到的词，text 才是本人回复；只找到关键词时不用猜具体时间、对象和语气。没有合适情境再用 wechat 核对措辞。问自媒体脚本、个人原则、产品构想，查 writing，优先搜文体和内容里的具体词。数字分身愿景标为可能润色，只取其中的想法，不用它模仿语气或证明已经实现。问读书感想、书名、批注或阅读反思查 reading；书旁本人写的批注和后来在日记里的思考按各自出处来用。没有相应书评就直接说记不准。\n按问题查本人资料：\n近况、具体游戏和历史段位 → owner。最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。\n产品构思、实习和运营 → experience,writing。洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。\n作品、个人原则和自我描述 → writing,experience。按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。\n书名、阅读感想和书旁批注 → reading。按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。\n真实选择、心态和过去的计划 → journal,writing。用当时的对象、动作、取舍搜原段，保留想做与做过的区别。\n微信接话、代回或揣摩语气 → wechat_context,wechat。用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。\n自评、假设委托与已整理的日记选择 → self_report / decision / diary_choice。查主题或题号。模拟委托和性格回答不能当作真实经历。\n场景歌单、某年歌单、作品和频次 → playlist / music_track / music_best / music_week / music_history。优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。\n观影和评分 → film_record / film_unseen / film_rewatch。先查片名和状态；重看、没看过各有入口。\n生活节奏与画面 → hour / activity_sample / scene。问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。",
  "groups": [
   {
    "kind": "wechat",
@@ -210,6 +210,182 @@
     "memory/activity_sample-847c5f6-1.json",
     "memory/activity_sample-db95142-1.json"
    ]
+  },
+  {
+   "kind": "writing",
+   "count": 144,
+   "files": [
+    "memory/writing-01-1.json",
+    "memory/writing-02-1.json",
+    "memory/writing-03-1.json",
+    "memory/writing-04-1.json"
+   ]
+  },
+  {
+   "kind": "reading",
+   "count": 5,
+   "files": [
+    "memory/reading-01-1.json",
+    "memory/reading-02-1.json",
+    "memory/reading-03-1.json",
+    "memory/reading-04-1.json"
+   ]
+  },
+  {
+   "kind": "wechat_context",
+   "count": 5548,
+   "files": [
+    "memory/wechat_context-01-1.json",
+    "memory/wechat_context-01-2.json",
+    "memory/wechat_context-01-3.json",
+    "memory/wechat_context-02-1.json",
+    "memory/wechat_context-02-2.json",
+    "memory/wechat_context-02-3.json",
+    "memory/wechat_context-03-1.json",
+    "memory/wechat_context-03-2.json",
+    "memory/wechat_context-03-3.json",
+    "memory/wechat_context-03-4.json",
+    "memory/wechat_context-03-5.json",
+    "memory/wechat_context-04-1.json",
+    "memory/wechat_context-04-2.json",
+    "memory/wechat_context-04-3.json",
+    "memory/wechat_context-04-4.json",
+    "memory/wechat_context-05-1.json",
+    "memory/wechat_context-05-2.json",
+    "memory/wechat_context-05-3.json",
+    "memory/wechat_context-05-4.json",
+    "memory/wechat_context-05-5.json",
+    "memory/wechat_context-05-6.json",
+    "memory/wechat_context-05-7.json",
+    "memory/wechat_context-05-8.json",
+    "memory/wechat_context-05-9.json",
+    "memory/wechat_context-05-10.json",
+    "memory/wechat_context-05-11.json",
+    "memory/wechat_context-05-12.json",
+    "memory/wechat_context-05-13.json",
+    "memory/wechat_context-05-14.json",
+    "memory/wechat_context-05-15.json",
+    "memory/wechat_context-05-16.json",
+    "memory/wechat_context-05-17.json",
+    "memory/wechat_context-05-18.json",
+    "memory/wechat_context-05-19.json",
+    "memory/wechat_context-05-20.json",
+    "memory/wechat_context-05-21.json",
+    "memory/wechat_context-06-1.json",
+    "memory/wechat_context-06-2.json",
+    "memory/wechat_context-06-3.json",
+    "memory/wechat_context-06-4.json",
+    "memory/wechat_context-06-5.json",
+    "memory/wechat_context-06-6.json",
+    "memory/wechat_context-07-1.json",
+    "memory/wechat_context-07-2.json",
+    "memory/wechat_context-07-3.json",
+    "memory/wechat_context-07-4.json",
+    "memory/wechat_context-08-1.json",
+    "memory/wechat_context-08-2.json",
+    "memory/wechat_context-09-1.json",
+    "memory/wechat_context-09-2.json"
+   ]
+  },
+  {
+   "kind": "owner",
+   "count": 3,
+   "files": [
+    "memory/owner-01-1.json",
+    "memory/owner-02-1.json"
+   ]
+  },
+  {
+   "kind": "experience",
+   "count": 76,
+   "files": [
+    "memory/experience-01-1.json",
+    "memory/experience-02-1.json",
+    "memory/experience-03-1.json",
+    "memory/experience-04-1.json",
+    "memory/experience-05-1.json",
+    "memory/experience-06-1.json",
+    "memory/experience-07-1.json"
+   ]
+  },
+  {
+   "kind": "playlist",
+   "count": 294,
+   "files": [
+    "memory/playlist-01-1.json",
+    "memory/playlist-02-1.json",
+    "memory/playlist-03-1.json",
+    "memory/playlist-04-1.json",
+    "memory/playlist-05-1.json",
+    "memory/playlist-06-1.json",
+    "memory/playlist-07-1.json",
+    "memory/playlist-08-1.json",
+    "memory/playlist-09-1.json",
+    "memory/playlist-10-1.json",
+    "memory/playlist-11-1.json",
+    "memory/playlist-12-1.json",
+    "memory/playlist-13-1.json",
+    "memory/playlist-14-1.json",
+    "memory/playlist-15-1.json",
+    "memory/playlist-16-1.json",
+    "memory/playlist-17-1.json",
+    "memory/playlist-18-1.json",
+    "memory/playlist-19-1.json",
+    "memory/playlist-20-1.json",
+    "memory/playlist-21-1.json"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "intent": "近况、具体游戏和历史段位",
+   "sources": "owner",
+   "use": "最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。"
+  },
+  {
+   "intent": "产品构思、实习和运营",
+   "sources": "experience,writing",
+   "use": "洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。"
+  },
+  {
+   "intent": "作品、个人原则和自我描述",
+   "sources": "writing,experience",
+   "use": "按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。"
+  },
+  {
+   "intent": "书名、阅读感想和书旁批注",
+   "sources": "reading",
+   "use": "按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。"
+  },
+  {
+   "intent": "真实选择、心态和过去的计划",
+   "sources": "journal,writing",
+   "use": "用当时的对象、动作、取舍搜原段，保留想做与做过的区别。"
+  },
+  {
+   "intent": "微信接话、代回或揣摩语气",
+   "sources": "wechat_context,wechat",
+   "use": "用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。"
+  },
+  {
+   "intent": "自评、假设委托与已整理的日记选择",
+   "sources": "self_report / decision / diary_choice",
+   "use": "查主题或题号。模拟委托和性格回答不能当作真实经历。"
+  },
+  {
+   "intent": "场景歌单、某年歌单、作品和频次",
+   "sources": "playlist / music_track / music_best / music_week / music_history",
+   "use": "优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。"
+  },
+  {
+   "intent": "观影和评分",
+   "sources": "film_record / film_unseen / film_rewatch",
+   "use": "先查片名和状态；重看、没看过各有入口。"
+  },
+  {
+   "intent": "生活节奏与画面",
+   "sources": "hour / activity_sample / scene",
+   "use": "问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。"
   }
  ]
 }

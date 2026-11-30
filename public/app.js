@@ -169,7 +169,6 @@ function sync(state) {
   $("next-choice").textContent = state.thinking ? "正在想…" : state.failure ? "重试" : "让 Leo 再选";
   if (state.reason !== lastReasonText) {
     lastReasonText = state.reason;
-    $("ask-reason").hidden = !state.reason;
     const round = $("round-reason");
     round.hidden = !state.reason;
     round.textContent = state.reason ? "本轮理由：" + state.reason : "";
@@ -291,7 +290,7 @@ function bubble(text, kind) {
 function composerState() {
   $("send").disabled = busy || !field.value.trim();
   $("reset").disabled = busy || log.children.length <= 1;
-  for (const b of document.querySelectorAll("#visit button, #ask-reason")) b.disabled = busy;
+  for (const b of document.querySelectorAll("#visit button")) b.disabled = busy;
 }
 async function ask(question, retryEl = null, scene = game.state(), intent = "chat") {
   const text = question.trim();
@@ -365,15 +364,6 @@ function rememberAnswer(question, answer) {
   if (history.length > 8) history.shift();
 }
 
-$("ask-reason").onclick = () => {
-  const { reason } = game.state();
-  if (!reason || busy) return;
-  const question = "你为什么选了现在这个活动？";
-  bubble(question, "you");
-  bubble(reason, "owner");
-  rememberAnswer(question, reason);
-  composerState();
-};
 $("reset").onclick = () => {
   history.length = 0;
   log.replaceChildren(greeting.cloneNode(true));
