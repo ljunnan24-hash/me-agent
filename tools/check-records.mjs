@@ -40,7 +40,7 @@ for (const [kind, key] of [["decision", "decisions"], ["diary_choice", "diary"]]
     ]}}]});
   };
   const req = new Request("http://localhost/functions/v1/app", {method:"POST",
-    headers:{"content-type":"application/json"}, body:JSON.stringify({question:item.title, room:"garden", minute:600})});
+    headers:{"content-type":"application/json"}, body:JSON.stringify({question:item.title + " 这条的出处？", room:"garden", minute:600})});
   const response = await handle(req, () => "test", transport);
   assert.equal(response.status, 200);
   const result = await response.json();

@@ -13,11 +13,23 @@ const answers = key => comparison.find(group => group.key === key).items.map(
   ({id, title, human, scene}) => ({id, title, human, scene})
 );
 
+const referenceRoot = "skills/me-agent/references/";
+const manifest = await json(referenceRoot + "memory-index.json");
+const memory = {};
+for (const group of manifest.groups) {
+  const shards = await Promise.all(group.files.map(file => json(referenceRoot + file)));
+  memory[group.kind] = shards.flat();
+  if (memory[group.kind].length !== group.count) throw Error("记录数量不一致 " + group.kind);
+}
+
 const catalog = {
+  memory,
+  memoryVersion: manifest.version,
   decision: answers("decisions"),
   diary_choice: answers("diary"),
   prompt: [
     (await read("data/persona.md")).trim(),
+    manifest.instructions,
     "以下是本人的日记摘句，供判断价值取向。\n" + diary.join("\n"),
     "以下是本人发过的消息，只参考表达习惯。\n" + Object.values(chat).flat().join(" ｜ "),
   ].join("\n\n"),
