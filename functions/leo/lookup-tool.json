@@ -1,0 +1,68 @@
+{
+  "type": "function",
+  "function": {
+    "name": "lookup",
+    "description": "查询真实片单、歌单、按小时汇总的设备活动或当前模拟小屋状态（scene）。仅返回少量匹配记录。film_record 和 music_track 用准确作品名。没看过的片用 film_unseen，明确要求重温用 film_rewatch。music_best 的顺序只用于列举，周榜和历史榜有排名。hour 需要 0 到 23 点。 遇到类似的订阅、排期、访谈或协商取舍用 decision；查日记里的历史选择或计划用 diary_choice。具体榜单名次传 rank，从 1 起，末名传 last。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "film_record",
+            "film_unseen",
+            "film_rewatch",
+            "music_best",
+            "music_week",
+            "music_history",
+            "music_track",
+            "hour",
+            "scene",
+            "decision",
+            "diary_choice"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "genre": {
+          "type": "string"
+        },
+        "exclude_genres": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hour": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+        },
+        "rank": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "string",
+              "enum": [
+                "last"
+              ]
+            }
+          ],
+          "description": "周榜或历史榜的名次"
+        },
+        "record_id": {
+          "type": "string",
+          "description": "决策或日记条目编号。省略可先取得题目索引，再选最相关的一条。"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
