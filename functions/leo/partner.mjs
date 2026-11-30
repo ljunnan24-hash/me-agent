@@ -10,7 +10,7 @@ const direct = [
   [/^(?:择偶|另一半的)?价值观和边界有(?:没有|什么)硬要求(?:吗)?$/, 'U00000106'],
   [/^(?:相处(?:呢)?|你对另一半有什么期待)$/, 'U00000108'],
 ];
-export function partnerAnswer(records, question, history = []) {
+function matchPartner(records, question, history) {
   if (!Array.isArray(records.owner)) return null;
   const previous = history.at(-1)?.question || '';
   if (!topic.test(question) && !(topic.test(previous) && followUp.test(question))) return null;
@@ -23,4 +23,20 @@ export function partnerAnswer(records, question, history = []) {
   if (row) return {source:'owner',answer:row.text,rows:[rowText(row)]};
   const asksAdvice = /给(?:别人|朋友)的建议|劝朋友/.test(text);
   return {source:'owner',rows:interview.filter(r => asksAdvice || r.id !== 'U00000107').map(rowText)};
+}
+
+// A chat turn records what the twin said, not what the owner said in an interview.
+export function partnerAnswer(records, question, history = []) {
+  const last = history.at(-1);
+  const checksLastAnswer = /(?:刚才|上句|上一句|那句|这句|刚刚).{0,25}(?:原话|出处|来源|依据|说过)|(?:说过|讲过).{0,8}(?:那句|这句|这话)|(?:以前|当时|真的?|确实).{0,5}(?:这么|这样)?(?:说过|讲过)(?:吗|么)?[？?。]?$|^(?:有(?:原话|出处|依据|来源)|是你的原话|你说过)(?:吗|么)?[？?。]?$/;
+  if (last && checksLastAnswer.test(question)) {
+    const prior = matchPartner(records, last.question, history.slice(0, -1));
+    if (prior) {
+      if (prior.answer && prior.answer === last.answer) return {...prior, answer: '有，我当时说的是：“' + prior.answer + '”'};
+      const exact = prior.rows.find(row => row.split(' · ').at(-1) === last.answer);
+      if (exact) return {source:'owner', answer:'有，我当时说的是：“' + last.answer + '”',rows:[exact]};
+      return {source:'owner', answer:'刚才那句是我就你问的问题说的。没有能对上那句话的本人原话。',rows:[]};
+    }
+  }
+  return matchPartner(records, question, history);
 }
