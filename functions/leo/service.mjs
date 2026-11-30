@@ -40,7 +40,7 @@ function admit(request) {
 }
 
 export async function handle(request, getKey, transport=fetch) {
-  if (request.method === "GET") return json({service:"leo-chat", version:"leo-sources-v1"});
+  if (request.method === "GET") return json({service:"leo-chat", version:"leo-sources-v1",memoryVersion:data.memoryVersion,selfReportCount:data.memory.self_report.length});
   if (request.method !== "POST") return error("只接受聊天消息。",405);
   if (!request.headers.get("content-type")?.startsWith("application/json")) return error("消息格式不对。",415);
   if (inFlight >= 8 || !admit(request)) return error("现在聊的人有点多，稍后再试。",429);
@@ -55,6 +55,16 @@ export async function handle(request, getKey, transport=fetch) {
         !Number.isInteger(minute) || minute < 0 || minute >= 1440 || !Object.hasOwn(data.rooms,room) ||
         (choice && !Object.hasOwn(data.activities,choice)) || typeof reason !== "string" || reason.length > 240)
       return error("请刷新小屋再发一次。",400);
+    const reportIds = question.toUpperCase().match(/\bQ\d{3}\b/g) ?? [];
+    if (reportIds.length === 1 && /自评|陈述|原答|当时.{0,5}选|这道题|这题|哪一项|对还是不对/.test(question)
+        && !/为什么|怎么理解|举例|解释|说明原因/.test(question)) {
+      const record = data.memory.self_report.find(row => row.id === reportIds[0]);
+      if (record) {
+        const split = record.text.lastIndexOf(" ");
+        const answer = "“" + record.text.slice(0, split) + "” 我当时选的是「" + record.text.slice(split + 1) + "」。";
+        return json({answer, sources: /出处|来源/.test(question) ? [record.id + " · " + record.text] : []});
+      }
+    }
     const key = getKey();
     if (!key) return error("小屋聊天服务还没就绪。",503);
     const scene = "模拟 " + String(Math.floor(minute/60)).padStart(2,"0") + ":" + String(minute%60).padStart(2,"0") +
@@ -67,6 +77,7 @@ export async function handle(request, getKey, transport=fetch) {
     const messages = [{role:"system",content:prompt}];
     for (const t of history) messages.push({role:"user", content:t.question},{role:"assistant", content:t.answer});
     messages.push({role:"user",content:question});
+    const wantsSources = /出处|来源|依据在哪|哪(?:篇|条)记录|原话吗|原句吗|真是你(?:写|说)的/.test(question);
     const evidence = new Set();
     const deadline = AbortSignal.timeout(55000);
     for (let step=0; step<3; step++) {
@@ -86,7 +97,7 @@ export async function handle(request, getKey, transport=fetch) {
         let answer = msg.content.trim();
         if (/你(?:的名字是|的名字叫|就是|是|叫)\s*Leo\b/i.test(answer) &&
             ![...history.map(t=>t.question),question].some(q=>/leo/i.test(q))) answer="你还没告诉我怎么称呼你";
-        return json({answer,sources:[...evidence]});
+        return json({answer,sources:wantsSources ? [...evidence] : []});
       }
       if (step === 2 || first?.finish_reason !== "tool_calls" || !msg?.tool_calls?.length) break;
       messages.push({role:"assistant",content:msg.content ?? "",tool_calls:msg.tool_calls});
