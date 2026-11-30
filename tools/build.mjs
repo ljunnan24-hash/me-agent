@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { gzipSync } from "node:zlib";
 
 const at = file => new URL("../" + file, import.meta.url);
 const read = file => readFile(at(file), "utf8");
@@ -44,5 +45,12 @@ const catalog = {
   rooms: Object.fromEntries(Object.entries(world.rooms).map(([id, r]) => [id, r.name])),
 };
 
-await writeFile(at("functions/leo/catalog-data.mjs"), "export default " + JSON.stringify(catalog) + ";\n");
+// Keep the whole verified catalogue within the hosting service's bundle limit.
+const encoded = gzipSync(JSON.stringify(catalog), {level: 9}).toString("base64");
+const moduleSource = [
+  'const packed = Uint8Array.from(atob(' + JSON.stringify(encoded) + '), c => c.charCodeAt(0));',
+  'const decoded = new Blob([packed]).stream().pipeThrough(new DecompressionStream("gzip"));',
+  'export default await new Response(decoded).json();',
+].join("\n");
+await writeFile(at("functions/leo/catalog-data.mjs"), moduleSource + "\n");
 console.log("已生成聊天目录，含 %d 部电影、%d 首红心歌曲。", catalog.movies.length, catalog.hearts.length);

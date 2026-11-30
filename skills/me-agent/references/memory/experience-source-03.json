@@ -4,20 +4,31 @@
   "topic": "产品构想",
   "context": "创业思考",
   "form": "本人写作原文",
-  "text": "ai颜值评价"
+  "text": "ai颜值评价",
+  "nearby": {
+   "上段": "E47815948cbf8",
+   "下段": "Eeaefeed2e133"
+  }
  },
  {
   "id": "Eeaefeed2e133",
   "topic": "产品构想",
   "context": "创业思考",
   "form": "本人写作原文",
-  "text": "ai信息聚合站   aihot，2026.1"
+  "text": "ai信息聚合站   aihot，2026.1",
+  "nearby": {
+   "上段": "Ee5bd5dbbb255",
+   "下段": "E7c3645e14ec9"
+  }
  },
  {
   "id": "E7c3645e14ec9",
   "topic": "产品构想",
   "context": "创业思考",
   "form": "本人写作原文",
-  "text": "模型分类器"
+  "text": "模型分类器",
+  "nearby": {
+   "上段": "Eeaefeed2e133"
+  }
  }
 ]

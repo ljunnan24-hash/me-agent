@@ -25,48 +25,72 @@
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "围绕用户希望被欣赏、获得趣味反馈的需求，设计 AI 照片评价产品，并完成海外商业化探索。"
+  "text": "围绕用户希望被欣赏、获得趣味反馈的需求，设计 AI 照片评价产品，并完成海外商业化探索。",
+  "nearby": {
+   "下段": "E8431ad496bc2"
+  }
  },
  {
   "id": "E8431ad496bc2",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "**用户洞察与产品设计：**将“发现个人亮点、提供具体赞赏”作为核心反馈机制；结合海外用户的 meme 文化与玩笑偏好，设计可主动选择的“锐评模式”，满足认可与娱乐需求。"
+  "text": "**用户洞察与产品设计：**将“发现个人亮点、提供具体赞赏”作为核心反馈机制；结合海外用户的 meme 文化与玩笑偏好，设计可主动选择的“锐评模式”，满足认可与娱乐需求。",
+  "nearby": {
+   "上段": "Ec6df6c6a8a16",
+   "下段": "Ead6f5328e578"
+  }
  },
  {
   "id": "Ead6f5328e578",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "**提示词规范：**针对不同族裔与肤色制定评价规则，约束审美偏见、刻板印象及冒犯性表达，在个性化赞赏与幽默反馈之间明确边界。"
+  "text": "**提示词规范：**针对不同族裔与肤色制定评价规则，约束审美偏见、刻板印象及冒犯性表达，在个性化赞赏与幽默反馈之间明确边界。",
+  "nearby": {
+   "上段": "E8431ad496bc2"
+  }
  },
  {
   "id": "Eecf5dc4ef028",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "运营技能：掌握PS、PR、秀米、135编辑器、剪映等各类文图频编辑软件，掌握Office办公软件。"
+  "text": "运营技能：掌握PS、PR、秀米、135编辑器、剪映等各类文图频编辑软件，掌握Office办公软件。",
+  "nearby": {
+   "下段": "E4f4ae9f0b9af"
+  }
  },
  {
   "id": "E4f4ae9f0b9af",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "产品技能：丰富PRD撰写经验，熟练使用Figma、Axure、XMind、Visio、Google Stitch原型设计。"
+  "text": "产品技能：丰富PRD撰写经验，熟练使用Figma、Axure、XMind、Visio、Google Stitch原型设计。",
+  "nearby": {
+   "上段": "Eecf5dc4ef028",
+   "下段": "Efa98ac70173e"
+  }
  },
  {
   "id": "Efa98ac70173e",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "数据技能：熟练使用SQL、A/B test、Excel高级函数公式运用，能独立完成数据查询提取、处理、分析和图表可视化。"
+  "text": "数据技能：熟练使用SQL、A/B test、Excel高级函数公式运用，能独立完成数据查询提取、处理、分析和图表可视化。",
+  "nearby": {
+   "上段": "E4f4ae9f0b9af",
+   "下段": "Ebc5c7f767229"
+  }
  },
  {
   "id": "Ebc5c7f767229",
   "topic": "履历与项目",
   "context": "个人简历",
   "form": "简历原文，仅核对自述",
-  "text": "AI技能：熟悉使用Claude Code、Codex、Cursor、Trae等AI Coding工具，了解CNN，RNN等深度学习模型，Transformer 架构；对AI有强烈兴趣，了解AI发展历史和技术边界，了解RAG、Prompt Engineering、Workflow、SFT并有相关实践经验。"
+  "text": "AI技能：熟悉使用Claude Code、Codex、Cursor、Trae等AI Coding工具，了解CNN，RNN等深度学习模型，Transformer 架构；对AI有强烈兴趣，了解AI发展历史和技术边界，了解RAG、Prompt Engineering、Workflow、SFT并有相关实践经验。",
+  "nearby": {
+   "上段": "Efa98ac70173e"
+  }
  }
 ]

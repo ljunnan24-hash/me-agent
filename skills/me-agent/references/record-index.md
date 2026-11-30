@@ -197,3 +197,124 @@
 - [旅行翻译与工具使用 · 3 条](memory/experience-source-14.json)
 - [本人自述 · 14 条](memory/experience-source-15.json)
 - [面试准备与产品判断 · 12 条](memory/experience-source-16.json)
+
+## 逐源原件
+
+查某一次选择为什么发生时，先找同一来源的原段。按编号读出的 nearby 给出已开放的相邻段号，可沿编号补上下句。微信配对中，来信在 context，本人发出的文字在 text。多条来信用 ‖ 分隔，群聊可能有不同说话人。检查用途：日记、本人微信可以参考语气；学习清单、工具整理稿、愿景、论文、作品标题和工作复盘只核对选题、构想或当时的记录。定投需区分计划、申请与成交，备注查 experience。听过几遍、专辑、歌曲时长、作品年份和地区查 media_record。设备事件的匿名计数查 device_record，可按应用、时段或时长搜索。整理的数学、英语、技术与经济学习资料另查 study_notes，只说明记录过这些内容。篇名只能说明收录，引用书评查本人批注。
+
+### 工作、学习和项目
+
+- [ai产品需求等 · 1–150](memory/experience-archive-001.json)
+- [目标对齐个人智能体_PRD_v0.1 · 151–300](memory/experience-archive-002.json)
+- [目标对齐个人智能体_PRD_v0.1 · 301–450](memory/experience-archive-003.json)
+- [目标对齐个人智能体_PRD_v0.1等 · 451–600](memory/experience-archive-004.json)
+- [旅行思考 · 601–750](memory/experience-archive-005.json)
+- [音乐推荐算法等 · 751–900](memory/experience-archive-006.json)
+- [同期工作笔记 007等 · 901–1050](memory/experience-archive-007.json)
+- [秋招记录等 · 1051–1200](memory/experience-archive-008.json)
+- [Recipe 饮食管理毕业设计 · 1201–1350](memory/experience-archive-009.json)
+- [Recipe 饮食管理毕业设计 · 1351–1356](memory/experience-archive-010.json)
+
+### 本人写作和发布记录
+
+- [人生准则等 · 1–78](memory/writing-archive-001.json)
+
+### 学习材料原文
+
+- [学习笔记 · 1–150](memory/study_notes-archive-001.json)
+- [学习笔记 · 151–300](memory/study_notes-archive-002.json)
+- [学习笔记 · 301–450](memory/study_notes-archive-003.json)
+- [学习笔记等 · 451–600](memory/study_notes-archive-004.json)
+- [RAG 系统学习报告 · 601–750](memory/study_notes-archive-005.json)
+- [RAG 系统学习报告等 · 751–900](memory/study_notes-archive-006.json)
+- [旅行英语学习 · 901–1050](memory/study_notes-archive-007.json)
+- [旅行英语学习等 · 1051–1200](memory/study_notes-archive-008.json)
+- [10 天本科知识速过计划等 · 1201–1350](memory/study_notes-archive-009.json)
+- [高等数学学习总结_第一轮复习 · 1351–1500](memory/study_notes-archive-010.json)
+- [高等数学学习总结_第一轮复习等 · 1501–1650](memory/study_notes-archive-011.json)
+- [高等数学学习成果总结_五大主线等 · 1651–1683](memory/study_notes-archive-012.json)
+
+### 阅读目录与批注
+
+- [读书笔记 · 1–10](memory/reading-archive-001.json)
+
+### 日记及早期归档
+
+- [日记等 · 1–150](memory/journal-archive-001.json)
+- [早期日记 13等 · 151–216](memory/journal-archive-002.json)
+
+### 微信本人消息
+
+- [本人微信 · 1–150](memory/wechat-archive-001.json)
+- [本人微信 · 151–300](memory/wechat-archive-002.json)
+- [本人微信 · 301–450](memory/wechat-archive-003.json)
+- [本人微信 · 451–600](memory/wechat-archive-004.json)
+- [本人微信 · 601–750](memory/wechat-archive-005.json)
+- [本人微信 · 751–900](memory/wechat-archive-006.json)
+- [本人微信 · 901–1050](memory/wechat-archive-007.json)
+- [本人微信 · 1051–1200](memory/wechat-archive-008.json)
+- [本人微信 · 1201–1350](memory/wechat-archive-009.json)
+- [本人微信 · 1351–1500](memory/wechat-archive-010.json)
+- [本人微信 · 1501–1650](memory/wechat-archive-011.json)
+- [本人微信 · 1651–1800](memory/wechat-archive-012.json)
+- [本人微信 · 1801–1950](memory/wechat-archive-013.json)
+- [本人微信 · 1951–2100](memory/wechat-archive-014.json)
+- [本人微信 · 2101–2250](memory/wechat-archive-015.json)
+- [本人微信 · 2251–2400](memory/wechat-archive-016.json)
+- [本人微信 · 2401–2550](memory/wechat-archive-017.json)
+- [本人微信 · 2551–2700](memory/wechat-archive-018.json)
+- [本人微信 · 2701–2850](memory/wechat-archive-019.json)
+- [本人微信 · 2851–3000](memory/wechat-archive-020.json)
+- [本人微信 · 3001–3039](memory/wechat-archive-021.json)
+
+### 匿名来信与本人回复
+
+- [微信来信与回复 · 1–150](memory/wechat_context-archive-001.json)
+- [微信来信与回复 · 151–300](memory/wechat_context-archive-002.json)
+- [微信来信与回复 · 301–450](memory/wechat_context-archive-003.json)
+- [微信来信与回复 · 451–600](memory/wechat_context-archive-004.json)
+- [微信来信与回复 · 601–750](memory/wechat_context-archive-005.json)
+- [微信来信与回复 · 751–900](memory/wechat_context-archive-006.json)
+- [微信来信与回复 · 901–1050](memory/wechat_context-archive-007.json)
+- [微信来信与回复 · 1051–1200](memory/wechat_context-archive-008.json)
+- [微信来信与回复 · 1201–1350](memory/wechat_context-archive-009.json)
+- [微信来信与回复 · 1351–1500](memory/wechat_context-archive-010.json)
+- [微信来信与回复 · 1501–1650](memory/wechat_context-archive-011.json)
+- [微信来信与回复 · 1651–1800](memory/wechat_context-archive-012.json)
+- [微信来信与回复 · 1801–1950](memory/wechat_context-archive-013.json)
+- [微信来信与回复 · 1951–2100](memory/wechat_context-archive-014.json)
+- [微信来信与回复 · 2101–2250](memory/wechat_context-archive-015.json)
+- [微信来信与回复 · 2251–2400](memory/wechat_context-archive-016.json)
+- [微信来信与回复 · 2401–2550](memory/wechat_context-archive-017.json)
+- [微信来信与回复 · 2551–2687](memory/wechat_context-archive-018.json)
+
+### 音乐与电影原始字段
+
+- [自建歌单曲目等 · 1–150](memory/media_record-archive-001.json)
+- [周播放榜等 · 151–300](memory/media_record-archive-002.json)
+- [红心曲库 · 301–450](memory/media_record-archive-003.json)
+- [红心曲库 · 451–600](memory/media_record-archive-004.json)
+- [红心曲库 · 601–750](memory/media_record-archive-005.json)
+- [红心曲库 · 751–900](memory/media_record-archive-006.json)
+- [红心曲库 · 901–1050](memory/media_record-archive-007.json)
+- [红心曲库 · 1051–1200](memory/media_record-archive-008.json)
+- [红心曲库 · 1201–1350](memory/media_record-archive-009.json)
+- [红心曲库 · 1351–1500](memory/media_record-archive-010.json)
+- [红心曲库 · 1501–1650](memory/media_record-archive-011.json)
+- [红心曲库 · 1651–1800](memory/media_record-archive-012.json)
+- [红心曲库 · 1801–1950](memory/media_record-archive-013.json)
+- [红心曲库 · 1951–2100](memory/media_record-archive-014.json)
+- [红心曲库 · 2101–2250](memory/media_record-archive-015.json)
+- [红心曲库 · 2251–2400](memory/media_record-archive-016.json)
+- [红心曲库等 · 2401–2550](memory/media_record-archive-017.json)
+- [自建歌单曲目 · 2551–2700](memory/media_record-archive-018.json)
+- [自建歌单曲目等 · 2701–2850](memory/media_record-archive-019.json)
+- [观影标注 · 2851–3000](memory/media_record-archive-020.json)
+- [观影标注 · 3001–3150](memory/media_record-archive-021.json)
+- [观影标注 · 3151–3186](memory/media_record-archive-022.json)
+
+### 设备事件分时计数
+
+- [活跃等 · 1–150](memory/device_record-archive-001.json)
+- [王者荣耀等 · 151–300](memory/device_record-archive-002.json)
+- [微信等 · 301–359](memory/device_record-archive-003.json)

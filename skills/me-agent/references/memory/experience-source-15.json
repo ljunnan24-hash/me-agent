@@ -4,97 +4,153 @@
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我正能量"
+  "text": "我正能量",
+  "nearby": {
+   "上段": "Pe0d98a706d60",
+   "下段": "E91c7c8f2afe0"
+  }
  },
  {
   "id": "E91c7c8f2afe0",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我乐观"
+  "text": "我乐观",
+  "nearby": {
+   "上段": "E490744bb4f15",
+   "下段": "Ec39d1b842fe3"
+  }
  },
  {
   "id": "Ec39d1b842fe3",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我勤俭节约"
+  "text": "我勤俭节约",
+  "nearby": {
+   "上段": "E91c7c8f2afe0",
+   "下段": "E5dc87151328c"
+  }
  },
  {
   "id": "E5dc87151328c",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我幽默"
+  "text": "我幽默",
+  "nearby": {
+   "上段": "Ec39d1b842fe3",
+   "下段": "E9f53c7619bfa"
+  }
  },
  {
   "id": "E9f53c7619bfa",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我礼貌"
+  "text": "我礼貌",
+  "nearby": {
+   "上段": "E5dc87151328c",
+   "下段": "E0aee3b85af12"
+  }
  },
  {
   "id": "E0aee3b85af12",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我懂得尊重人"
+  "text": "我懂得尊重人",
+  "nearby": {
+   "上段": "E9f53c7619bfa",
+   "下段": "Pc109f6f7e0cc"
+  }
  },
  {
   "id": "Ef8579dab154f",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我上进"
+  "text": "我上进",
+  "nearby": {
+   "上段": "Pc109f6f7e0cc",
+   "下段": "E7d9b1b9197a9"
+  }
  },
  {
   "id": "E7d9b1b9197a9",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我有目标感"
+  "text": "我有目标感",
+  "nearby": {
+   "上段": "Ef8579dab154f",
+   "下段": "E0dbd6c4beaf9"
+  }
  },
  {
   "id": "E0dbd6c4beaf9",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我声音好听"
+  "text": "我声音好听",
+  "nearby": {
+   "上段": "E7d9b1b9197a9",
+   "下段": "Pcb3a1f0745f9"
+  }
  },
  {
   "id": "E94d508005fc1",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我真诚待人"
+  "text": "我真诚待人",
+  "nearby": {
+   "上段": "Pd19e8c1ed23d",
+   "下段": "P7a0371b90eb1"
+  }
  },
  {
   "id": "Eaf122094bbcb",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我谦虚低调"
+  "text": "我谦虚低调",
+  "nearby": {
+   "上段": "P7a0371b90eb1",
+   "下段": "E78630697f87e"
+  }
  },
  {
   "id": "E78630697f87e",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我随和"
+  "text": "我随和",
+  "nearby": {
+   "上段": "Eaf122094bbcb",
+   "下段": "Eb800e5771633"
+  }
  },
  {
   "id": "Eb800e5771633",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我向往自由"
+  "text": "我向往自由",
+  "nearby": {
+   "上段": "E78630697f87e",
+   "下段": "Pfb47d75630b5"
+  }
  },
  {
   "id": "E615ea5b784c0",
   "topic": "本人自述",
   "context": "夸夸自己",
   "form": "本人写作原文",
-  "text": "我好奇"
+  "text": "我好奇",
+  "nearby": {
+   "上段": "Pfb47d75630b5",
+   "下段": "P2a606eaf9cda"
+  }
  }
 ]

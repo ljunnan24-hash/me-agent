@@ -2,7 +2,7 @@
   "type": "function",
   "function": {
     "name": "lookup",
-    "description": "查询真实片单、歌单、按小时汇总的设备活动或当前模拟小屋状态（scene）。仅返回少量匹配记录。film_record 和 music_track 用准确作品名。没看过的片用 film_unseen，明确要求重温用 film_rewatch。music_best 的顺序只用于列举，周榜和历史榜有排名。hour 需要 0 到 23 点。 遇到类似的订阅、排期、访谈或协商取舍用 decision；查日记里的历史选择或计划用 diary_choice。具体榜单名次传 rank，从 1 起，末名传 last。 微信回复或日常接话查 wechat；日记原句、取舍和计划查 journal；自评查 self_report；设备活动区间样本查 activity_sample。 朋友说了什么、相似来信怎么接，优先 wechat_context；个人随笔、自述、自媒体脚本、产品构想查 writing；书名、读书感想或阅读批注查 reading，query 带书名或主题。 本人最近在忙什么、具体爱玩哪款游戏、游戏段位查 owner；scene 仅用于明确询问小屋画面。 跨源问题用 search 并传 kinds、query；实习复盘、产品构思查 experience；场景或年度歌单查 playlist。",
+    "description": "查询真实片单、歌单、按小时汇总的设备活动或当前模拟小屋状态（scene）。仅返回少量匹配记录。film_record 和 music_track 用准确作品名。没看过的片用 film_unseen，明确要求重温用 film_rewatch。music_best 的顺序只用于列举，周榜和历史榜有排名。hour 需要 0 到 23 点。 遇到类似的订阅、排期、访谈或协商取舍用 decision；查日记里的历史选择或计划用 diary_choice。具体榜单名次传 rank，从 1 起，末名传 last。 微信回复或日常接话查 wechat；日记原句、取舍和计划查 journal；自评查 self_report；设备活动区间样本查 activity_sample。 朋友说了什么、相似来信怎么接，优先 wechat_context；个人随笔、自述、自媒体脚本、产品构想查 writing；书名、读书感想或阅读批注查 reading，query 带书名或主题。 本人最近在忙什么、具体爱玩哪款游戏、游戏段位查 owner；scene 仅用于明确询问小屋画面。 跨源问题用 search 并传 kinds、query；实习复盘、产品构思查 experience；场景或年度歌单查 playlist。 查曲目的专辑、时长、播放次数、片子年份和地区用 media_record；设备分时计数用 device_record；定投备注明确区分计划和成交。 通用学习资料、数学或英语整理稿查 study_notes，只用来核对收录主题和内容。",
     "parameters": {
       "type": "object",
       "properties": {
@@ -30,7 +30,10 @@
             "owner",
             "search",
             "experience",
-            "playlist"
+            "playlist",
+            "media_record",
+            "device_record",
+            "study_notes"
           ]
         },
         "title": {

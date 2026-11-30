@@ -1,0 +1,1553 @@
+[
+ {
+  "id": "S94ddb63fd025",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 111",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "3. LLM Router / Planner",
+  "nearby": {
+   "上段": "S9fb18fef0f6e",
+   "下段": "Sf0c977f45c6a"
+  }
+ },
+ {
+  "id": "Sf0c977f45c6a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 112",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "更高级的 Agent 系统会让一个小模型负责路由。",
+  "nearby": {
+   "上段": "S94ddb63fd025",
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "Sd049f9887156",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 115",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "用户问：",
+  "nearby": {
+   "上段": "S92da2a127c91",
+   "下段": "Sd94508520c03"
+  }
+ },
+ {
+  "id": "S5f4f7b23a0f4",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 117",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Router 可能输出："
+ },
+ {
+  "id": "S92f34d606c89",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 119",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "这就是 Agent 里的 Planner / Router。",
+  "nearby": {
+   "下段": "S5cda124939dd"
+  }
+ },
+ {
+  "id": "S5cda124939dd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 121",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "4. 混合方式",
+  "nearby": {
+   "上段": "S92f34d606c89",
+   "下段": "Sa415f1140927"
+  }
+ },
+ {
+  "id": "Sa415f1140927",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 122",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "生产系统通常会混合使用：",
+  "nearby": {
+   "上段": "S5cda124939dd",
+   "下段": "S39dacb16d467"
+  }
+ },
+ {
+  "id": "S39dacb16d467",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 123",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "规则+metadata filter+vector search+keyword search+reranker+LLM router",
+  "nearby": {
+   "上段": "Sa415f1140927",
+   "下段": "S5cd2abc02b0d"
+  }
+ },
+ {
+  "id": "S5cd2abc02b0d",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 124",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "不是只靠一种方法。",
+  "nearby": {
+   "上段": "S39dacb16d467",
+   "下段": "Sab8d269fe3b6"
+  }
+ },
+ {
+  "id": "Sab8d269fe3b6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 126",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "九、RAG 的完整链路",
+  "nearby": {
+   "上段": "S5cd2abc02b0d",
+   "下段": "S29987e97db20"
+  }
+ },
+ {
+  "id": "S29987e97db20",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 127",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "一个标准 RAG 系统大概是：",
+  "nearby": {
+   "上段": "Sab8d269fe3b6",
+   "下段": "S82bc7c7e8ef3"
+  }
+ },
+ {
+  "id": "S82bc7c7e8ef3",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 128",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. 文档上传      ↓2. 文档解析      ↓3. 文档切 chunk      ↓4. 每个 chunk 生成 embedding      ↓5. 存入向量数据库，同时保存原文和 metadata      ↓6. 用户提问      ↓7. 用户问题生成 embedding      ↓8. 根据 metadata 过滤      ↓9. 向量检索 / keyword search      ↓10. reranker 重排      ↓11. 取回 top-k 原文      ↓12. 拼进 prompt      ↓13. LLM 基于资料回答      ↓14. 返回答案和引用",
+  "nearby": {
+   "上段": "S29987e97db20",
+   "下段": "Sbe38f13b52fe"
+  }
+ },
+ {
+  "id": "Sbe38f13b52fe",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 130",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十、RAG 不是一个东西，而是一套系统",
+  "nearby": {
+   "上段": "S82bc7c7e8ef3",
+   "下段": "Sfbee070ec46b"
+  }
+ },
+ {
+  "id": "Sfbee070ec46b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 131",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 不是简单的：",
+  "nearby": {
+   "上段": "Sbe38f13b52fe",
+   "下段": "S82388a9e4c0a"
+  }
+ },
+ {
+  "id": "S82388a9e4c0a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 132",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "embedding + vector database + GPT",
+  "nearby": {
+   "上段": "Sfbee070ec46b",
+   "下段": "Sf23a289497f8"
+  }
+ },
+ {
+  "id": "Sf23a289497f8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 133",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "更完整的 RAG 包括：",
+  "nearby": {
+   "上段": "S82388a9e4c0a",
+   "下段": "Sb9b2f2a214bd"
+  }
+ },
+ {
+  "id": "Sb9b2f2a214bd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 134",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Document Loader加载 PDF、网页、Markdown、Word、表格等。",
+  "nearby": {
+   "上段": "Sf23a289497f8",
+   "下段": "S03aa43f65196"
+  }
+ },
+ {
+  "id": "S03aa43f65196",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 135",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Parser解析文本、表格、图片、结构。",
+  "nearby": {
+   "上段": "Sb9b2f2a214bd",
+   "下段": "S3ec2ce60dc58"
+  }
+ },
+ {
+  "id": "S3ec2ce60dc58",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 136",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Chunker把长文档切成合适大小。",
+  "nearby": {
+   "上段": "S03aa43f65196",
+   "下段": "S5cba7d0fa4a6"
+  }
+ },
+ {
+  "id": "S5cba7d0fa4a6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 137",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Embedding Model把 chunk 转成向量。",
+  "nearby": {
+   "上段": "S3ec2ce60dc58",
+   "下段": "S328e3bd1fab9"
+  }
+ },
+ {
+  "id": "S328e3bd1fab9",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 138",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Vector Database存储向量和原文。",
+  "nearby": {
+   "上段": "S5cba7d0fa4a6",
+   "下段": "S6237671b5a6a"
+  }
+ },
+ {
+  "id": "S6237671b5a6a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 139",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Metadata Store保存标签、来源、时间、权限等。",
+  "nearby": {
+   "上段": "S328e3bd1fab9",
+   "下段": "S92d5fae4f7db"
+  }
+ },
+ {
+  "id": "S92d5fae4f7db",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 140",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Retriever根据用户问题检索相关 chunk。",
+  "nearby": {
+   "上段": "S6237671b5a6a",
+   "下段": "S2ba4e40bcb57"
+  }
+ },
+ {
+  "id": "S2ba4e40bcb57",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 141",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Reranker对检索结果重新排序。",
+  "nearby": {
+   "上段": "S92d5fae4f7db",
+   "下段": "S084d2067d634"
+  }
+ },
+ {
+  "id": "S084d2067d634",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 142",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Context Builder把检索结果组装进 prompt。",
+  "nearby": {
+   "上段": "S2ba4e40bcb57",
+   "下段": "Sdde65c762afb"
+  }
+ },
+ {
+  "id": "Sdde65c762afb",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 143",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Generator由 LLM 生成答案。",
+  "nearby": {
+   "上段": "S084d2067d634"
+  }
+ },
+ {
+  "id": "Sdedaa3abb7bd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 145",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Evaluation System评测检索和生成质量。",
+  "nearby": {
+   "下段": "Sf7a8118dae8b"
+  }
+ },
+ {
+  "id": "Sf7a8118dae8b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 147",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十一、RAG 里还有哪些关键技术点",
+  "nearby": {
+   "上段": "Sdedaa3abb7bd",
+   "下段": "S86d02a63e159"
+  }
+ },
+ {
+  "id": "S86d02a63e159",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 148",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. Chunking",
+  "nearby": {
+   "上段": "Sf7a8118dae8b",
+   "下段": "S52a586230e5b"
+  }
+ },
+ {
+  "id": "S52a586230e5b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 149",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "文档不能直接整篇 embedding，通常要切 chunk。",
+  "nearby": {
+   "上段": "S86d02a63e159",
+   "下段": "S36c75cd93e80"
+  }
+ },
+ {
+  "id": "S36c75cd93e80",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 150",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "如果 chunk 太小，会丢上下文。",
+  "nearby": {
+   "上段": "S52a586230e5b"
+  }
+ },
+ {
+  "id": "Sd7656172c5db",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 152",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "常见设置："
+ },
+ {
+  "id": "Sfc09a031cd00",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 156",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "2. Query Rewrite",
+  "nearby": {
+   "下段": "Se9d172cc77a2"
+  }
+ },
+ {
+  "id": "Se9d172cc77a2",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 157",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "用户问题经常不适合直接检索。",
+  "nearby": {
+   "上段": "Sfc09a031cd00",
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "Se92576052522",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 160",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "可以改写成：",
+  "nearby": {
+   "下段": "Se527c128d0c8"
+  }
+ },
+ {
+  "id": "Se527c128d0c8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 161",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "“What is the refund processing time after cancellation?”",
+  "nearby": {
+   "上段": "Se92576052522",
+   "下段": "S560f1158f79c"
+  }
+ },
+ {
+  "id": "S560f1158f79c",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 162",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Query rewrite 可以提升召回率。",
+  "nearby": {
+   "上段": "Se527c128d0c8",
+   "下段": "S6e54a7a3db63"
+  }
+ },
+ {
+  "id": "S6e54a7a3db63",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 164",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "3. Hybrid Search",
+  "nearby": {
+   "上段": "S560f1158f79c",
+   "下段": "Sd19e747d9c16"
+  }
+ },
+ {
+  "id": "Sd19e747d9c16",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 165",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "只靠向量搜索不一定够。",
+  "nearby": {
+   "上段": "S6e54a7a3db63",
+   "下段": "S8aa423c7e527"
+  }
+ },
+ {
+  "id": "S8aa423c7e527",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 166",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "现代 RAG 常用混合检索：",
+  "nearby": {
+   "上段": "Sd19e747d9c16",
+   "下段": "S5dc5f609d893"
+  }
+ },
+ {
+  "id": "S5dc5f609d893",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 167",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Vector Search+Keyword Search / BM25+Metadata Filter",
+  "nearby": {
+   "上段": "S8aa423c7e527",
+   "下段": "S437e24d99977"
+  }
+ },
+ {
+  "id": "S437e24d99977",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 168",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "向量搜索擅长语义相似。",
+  "nearby": {
+   "上段": "S5dc5f609d893",
+   "下段": "Sdf20d46739d9"
+  }
+ },
+ {
+  "id": "Sdf20d46739d9",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 169",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "关键词搜索擅长精确词匹配，比如 SKU、产品名、政策编号、错误码。",
+  "nearby": {
+   "上段": "S437e24d99977",
+   "下段": "S3be849f462a0"
+  }
+ },
+ {
+  "id": "S3be849f462a0",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 171",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "4. Reranker",
+  "nearby": {
+   "上段": "Sdf20d46739d9",
+   "下段": "S4b848c0d7e60"
+  }
+ },
+ {
+  "id": "S4b848c0d7e60",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 172",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "向量数据库通常先找 top 50 或 top 100。",
+  "nearby": {
+   "上段": "S3be849f462a0",
+   "下段": "S29f34937eda0"
+  }
+ },
+ {
+  "id": "S29f34937eda0",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 173",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "然后 reranker 重新排序，选最相关的 top 5 或 top 10 进入上下文。",
+  "nearby": {
+   "上段": "S4b848c0d7e60",
+   "下段": "Sa1641c27dfd7"
+  }
+ },
+ {
+  "id": "Sa1641c27dfd7",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 174",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "流程：",
+  "nearby": {
+   "上段": "S29f34937eda0",
+   "下段": "S9bcfa3adc0de"
+  }
+ },
+ {
+  "id": "S9bcfa3adc0de",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 175",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Vector Search 找 100 个候选      ↓Reranker 重排      ↓选前 5 个      ↓放入 LLM context",
+  "nearby": {
+   "上段": "Sa1641c27dfd7",
+   "下段": "S63cf045a6a06"
+  }
+ },
+ {
+  "id": "S63cf045a6a06",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 176",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "reranker 很重要，因为 embedding 找到的是“相似”，不一定是“最能回答问题”。",
+  "nearby": {
+   "上段": "S9bcfa3adc0de",
+   "下段": "S3a2eaf95626f"
+  }
+ },
+ {
+  "id": "S3a2eaf95626f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 178",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "5. Context Compression",
+  "nearby": {
+   "上段": "S63cf045a6a06",
+   "下段": "S061d500f6442"
+  }
+ },
+ {
+  "id": "S061d500f6442",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 179",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "检索出来的资料可能还是太长。",
+  "nearby": {
+   "上段": "S3a2eaf95626f",
+   "下段": "S8c5651d30a59"
+  }
+ },
+ {
+  "id": "S8c5651d30a59",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 180",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "可以先压缩：",
+  "nearby": {
+   "上段": "S061d500f6442",
+   "下段": "S42ad7f62572a"
+  }
+ },
+ {
+  "id": "S42ad7f62572a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 181",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Retrieved chunks      ↓Compression model      ↓只保留和问题相关的信息      ↓放入最终 prompt",
+  "nearby": {
+   "上段": "S8c5651d30a59",
+   "下段": "Sc074b9705ef7"
+  }
+ },
+ {
+  "id": "Sc074b9705ef7",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 182",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "这可以降低成本，也能减少无关信息干扰。",
+  "nearby": {
+   "上段": "S42ad7f62572a",
+   "下段": "Sdfada29d4727"
+  }
+ },
+ {
+  "id": "Sdfada29d4727",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 184",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "6. Agentic RAG",
+  "nearby": {
+   "上段": "Sc074b9705ef7",
+   "下段": "S43431d9a221c"
+  }
+ },
+ {
+  "id": "S43431d9a221c",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 185",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "传统 RAG 是：",
+  "nearby": {
+   "上段": "Sdfada29d4727",
+   "下段": "S9fbf42ab351c"
+  }
+ },
+ {
+  "id": "S9fbf42ab351c",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 186",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "用户问题    ↓检索一次    ↓回答",
+  "nearby": {
+   "上段": "S43431d9a221c",
+   "下段": "Sc2be56fd2959"
+  }
+ },
+ {
+  "id": "Sc2be56fd2959",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 187",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Agentic RAG 是：",
+  "nearby": {
+   "上段": "S9fbf42ab351c",
+   "下段": "S518e4fb3800d"
+  }
+ },
+ {
+  "id": "S518e4fb3800d",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 188",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "用户目标    ↓Agent 判断需要什么信息    ↓主动检索    ↓发现信息不足    ↓继续检索    ↓综合回答或执行任务",
+  "nearby": {
+   "上段": "Sc2be56fd2959",
+   "下段": "Saf73e4f1020f"
+  }
+ },
+ {
+  "id": "Saf73e4f1020f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 189",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "例如用户说：",
+  "nearby": {
+   "上段": "S518e4fb3800d"
+  }
+ },
+ {
+  "id": "S537a666bc1a6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 191",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Agentic RAG 不会只搜一次，而是可能分步骤："
+ },
+ {
+  "id": "Sd13d0a5cca8b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 194",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十二、RAG 和 Agent 的关系",
+  "nearby": {
+   "下段": "S3457f382c838"
+  }
+ },
+ {
+  "id": "S3457f382c838",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 195",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 不是 Agent 本身，而是 Agent 的一个工具。",
+  "nearby": {
+   "上段": "Sd13d0a5cca8b",
+   "下段": "S9717144c9516"
+  }
+ },
+ {
+  "id": "S9717144c9516",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 196",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Agent 可以拥有很多工具：",
+  "nearby": {
+   "上段": "S3457f382c838"
+  }
+ },
+ {
+  "id": "Sd4d73d89e506",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 198",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 主要解决：",
+  "nearby": {
+   "下段": "S6e64f19d1a68"
+  }
+ },
+ {
+  "id": "S6e64f19d1a68",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 199",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "从非结构化知识中找相关信息。",
+  "nearby": {
+   "上段": "Sd4d73d89e506"
+  }
+ },
+ {
+  "id": "S88f3027baa65",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 201",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "任务拆解",
+  "nearby": {
+   "下段": "S1398469a0c10"
+  }
+ },
+ {
+  "id": "S1398469a0c10",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 202",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "工具选择",
+  "nearby": {
+   "上段": "S88f3027baa65",
+   "下段": "S05d0147ac7f7"
+  }
+ },
+ {
+  "id": "S05d0147ac7f7",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 203",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "状态管理",
+  "nearby": {
+   "上段": "S1398469a0c10",
+   "下段": "S949968be2e25"
+  }
+ },
+ {
+  "id": "S949968be2e25",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 204",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "权限控制",
+  "nearby": {
+   "上段": "S05d0147ac7f7",
+   "下段": "S5c3e056c6a30"
+  }
+ },
+ {
+  "id": "S5c3e056c6a30",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 205",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "失败重试",
+  "nearby": {
+   "上段": "S949968be2e25"
+  }
+ },
+ {
+  "id": "S3649167ee3bb",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 207",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "执行记录",
+  "nearby": {
+   "下段": "Se3766d58f016"
+  }
+ },
+ {
+  "id": "Se3766d58f016",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 208",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "长期记忆",
+  "nearby": {
+   "上段": "S3649167ee3bb"
+  }
+ },
+ {
+  "id": "Sdc79b99d20a2",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 210",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "用户目标    ↓Manager Agent / Planner    ↓判断需要哪些数据源和工具    ↓调用 Shopify / Ads / Pinterest / RAG / Drive 等    ↓汇总证据    ↓生成内容或执行动作    ↓进入 approval",
+  "nearby": {
+   "下段": "S98f28c0d7dfd"
+  }
+ },
+ {
+  "id": "S98f28c0d7dfd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 212",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十三、RAG、Memory、Tool Calling 的区别",
+  "nearby": {
+   "上段": "Sdc79b99d20a2",
+   "下段": "S0a7aaddcc9f6"
+  }
+ },
+ {
+  "id": "S0a7aaddcc9f6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 213",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG",
+  "nearby": {
+   "上段": "S98f28c0d7dfd"
+  }
+ },
+ {
+  "id": "Scf612fc659d4",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 218",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Memory"
+ },
+ {
+  "id": "S9b73008fbe60",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 228",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Memory：知道用户偏好和历史任务RAG：查知识库Tools：操作外部系统",
+  "nearby": {
+   "下段": "Sf5b68749c9fd"
+  }
+ },
+ {
+  "id": "Sf5b68749c9fd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 230",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十四、RAG 和 Fine-tuning 的区别",
+  "nearby": {
+   "上段": "S9b73008fbe60",
+   "下段": "S7852b14a595f"
+  }
+ },
+ {
+  "id": "S7852b14a595f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 231",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 适合动态知识。",
+  "nearby": {
+   "上段": "Sf5b68749c9fd",
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "S95c2ebfe8f04",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 234",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "Fine-tuning 适合改变模型行为。",
+  "nearby": {
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "Sb8abdee69d52",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 237",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "一句话：",
+  "nearby": {
+   "下段": "S0debc271253a"
+  }
+ },
+ {
+  "id": "S0debc271253a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 238",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "知识更新用 RAG行为风格用 Fine-tuning真实操作用 Tools",
+  "nearby": {
+   "上段": "Sb8abdee69d52",
+   "下段": "S1537d9ad09cf"
+  }
+ },
+ {
+  "id": "S1537d9ad09cf",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 240",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十五、RAG 评测为什么重要",
+  "nearby": {
+   "上段": "S0debc271253a",
+   "下段": "S4bec97fd5f7c"
+  }
+ },
+ {
+  "id": "S4bec97fd5f7c",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 241",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 不等于不会幻觉。",
+  "nearby": {
+   "上段": "S1537d9ad09cf",
+   "下段": "S7eb989824e3f"
+  }
+ },
+ {
+  "id": "S7eb989824e3f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 242",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "即使检索到了正确资料，模型也可能：",
+  "nearby": {
+   "上段": "S4bec97fd5f7c",
+   "下段": "S5f28ea3dca2a"
+  }
+ },
+ {
+  "id": "S5f28ea3dca2a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 243",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "没用资料。",
+  "nearby": {
+   "上段": "S7eb989824e3f"
+  }
+ },
+ {
+  "id": "S65fdaecb2c59",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 248",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "所以 RAG 必须评测，而且要分层评测。",
+  "nearby": {
+   "下段": "S9b44882059cd"
+  }
+ },
+ {
+  "id": "S9b44882059cd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 249",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "不能只看最终答案“感觉好不好”。",
+  "nearby": {
+   "上段": "S65fdaecb2c59",
+   "下段": "Sf7aa6cdf5b47"
+  }
+ },
+ {
+  "id": "Sf7aa6cdf5b47",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 251",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十六、RAG 评测的核心三角",
+  "nearby": {
+   "上段": "S9b44882059cd",
+   "下段": "S9fe1f0d84f6e"
+  }
+ },
+ {
+  "id": "S9fe1f0d84f6e",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 252",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "RAG 评测可以用三个核心问题：",
+  "nearby": {
+   "上段": "Sf7aa6cdf5b47",
+   "下段": "Sdfe57791afba"
+  }
+ },
+ {
+  "id": "Sdfe57791afba",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 253",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. Context Relevance",
+  "nearby": {
+   "上段": "S9fe1f0d84f6e",
+   "下段": "S81510b1b36bd"
+  }
+ },
+ {
+  "id": "S81510b1b36bd",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 254",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "检索出来的资料和用户问题相关吗？",
+  "nearby": {
+   "上段": "Sdfe57791afba",
+   "下段": "S9fa31cdeba60"
+  }
+ },
+ {
+  "id": "S9fa31cdeba60",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 255",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "也就是：",
+  "nearby": {
+   "上段": "S81510b1b36bd",
+   "下段": "Sdaa4faca44ad"
+  }
+ },
+ {
+  "id": "Sdaa4faca44ad",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 256",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "有没有找对资料？",
+  "nearby": {
+   "上段": "S9fa31cdeba60",
+   "下段": "Sfce622c69052"
+  }
+ },
+ {
+  "id": "Sfce622c69052",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 258",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "2. Groundedness / Faithfulness",
+  "nearby": {
+   "上段": "Sdaa4faca44ad"
+  }
+ },
+ {
+  "id": "S180dfbff648b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 261",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "有没有根据资料回答？有没有编造？",
+  "nearby": {
+   "上段": "S9fa31cdeba60",
+   "下段": "S98f903f5cd4b"
+  }
+ },
+ {
+  "id": "S98f903f5cd4b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 263",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "3. Answer Relevance",
+  "nearby": {
+   "上段": "S180dfbff648b"
+  }
+ },
+ {
+  "id": "Sa135b570d128",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 266",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "回答有没有解决用户需求？",
+  "nearby": {
+   "上段": "S9fa31cdeba60",
+   "下段": "Sf10535350634"
+  }
+ },
+ {
+  "id": "Sf10535350634",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 268",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十七、第一层评测：检索质量",
+  "nearby": {
+   "上段": "Sa135b570d128",
+   "下段": "Sb3200210d57a"
+  }
+ },
+ {
+  "id": "Sb3200210d57a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 269",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. Context Recall",
+  "nearby": {
+   "上段": "Sf10535350634"
+  }
+ },
+ {
+  "id": "Sbeaa121f1ec8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 274",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "正确资料在："
+ },
+ {
+  "id": "S7105aa0cc57e",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 276",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "如果 top 5 检索结果里包含这段，说明召回成功。",
+  "nearby": {
+   "下段": "S02da9333b1e0"
+  }
+ },
+ {
+  "id": "S02da9333b1e0",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 278",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "2. Context Precision",
+  "nearby": {
+   "上段": "S7105aa0cc57e"
+  }
+ },
+ {
+  "id": "Sa79d77da1eef",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 281",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "top 5 结果：",
+  "nearby": {
+   "上段": "S92da2a127c91",
+   "下段": "S50610e08b9d6"
+  }
+ },
+ {
+  "id": "S50610e08b9d6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 282",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. 退款政策 ✅2. 订单管理 ❌3. 支付设置 ❌4. 免运费折扣 ❌5. 退款流程 ✅",
+  "nearby": {
+   "上段": "Sa79d77da1eef",
+   "下段": "S13e4629bb1f8"
+  }
+ },
+ {
+  "id": "S13e4629bb1f8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 283",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "说明 recall 可能还行，但 precision 不高。",
+  "nearby": {
+   "上段": "S50610e08b9d6",
+   "下段": "S37875dd9cfa8"
+  }
+ },
+ {
+  "id": "S37875dd9cfa8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 284",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "低 precision 会导致：",
+  "nearby": {
+   "上段": "S13e4629bb1f8",
+   "下段": "Sce9e8440a29c"
+  }
+ },
+ {
+  "id": "Sce9e8440a29c",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 285",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "上下文变长成本变高无关资料干扰模型答案跑偏",
+  "nearby": {
+   "上段": "S37875dd9cfa8"
+  }
+ },
+ {
+  "id": "Sbdfe8a9a6f6d",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 288",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "最常用的工程指标。",
+  "nearby": {
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "S27befc5c943b",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 293",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十八、第二层评测：生成质量",
+  "nearby": {
+   "下段": "S817a7f4659b2"
+  }
+ },
+ {
+  "id": "S817a7f4659b2",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 294",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. Faithfulness",
+  "nearby": {
+   "上段": "S27befc5c943b"
+  }
+ },
+ {
+  "id": "Sfd0f227e23fa",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 296",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "例如资料说：",
+  "nearby": {
+   "下段": "S73f4efd5b331"
+  }
+ },
+ {
+  "id": "S73f4efd5b331",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 297",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "订单 30 天内支持退款。",
+  "nearby": {
+   "上段": "Sfd0f227e23fa",
+   "下段": "S0dfae2088040"
+  }
+ },
+ {
+  "id": "S0dfae2088040",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 298",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "模型回答：",
+  "nearby": {
+   "上段": "S73f4efd5b331"
+  }
+ },
+ {
+  "id": "Sbd7b4cbd3b15",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 302",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "2. Answer Relevance"
+ },
+ {
+  "id": "Sd94508520c03",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 305",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "超过 30 天还能退款吗？",
+  "nearby": {
+   "上段": "Sd049f9887156"
+  }
+ },
+ {
+  "id": "Sa97e656f155a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 308",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "好回答：",
+  "nearby": {
+   "下段": "S6dd8327d2eb3"
+  }
+ },
+ {
+  "id": "S6dd8327d2eb3",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 309",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "通常不能。资料显示订单 30 天内支持退款，超过 30 天需要走特殊审批或资料中没有说明。",
+  "nearby": {
+   "上段": "Sa97e656f155a"
+  }
+ },
+ {
+  "id": "S9a7455f8a2c6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 312",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "如果有标准答案，就可以直接比较模型答案和 gold answer。",
+  "nearby": {
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "S6f4ddec4aace",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 318",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "答案即使对了，也要看引用是否真的支持答案。",
+  "nearby": {
+   "下段": "S92da2a127c91"
+  }
+ },
+ {
+  "id": "Sc70577146e51",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 320",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "答案：退款期限是30天。引用：refund_policy.md",
+  "nearby": {
+   "上段": "S92da2a127c91",
+   "下段": "Sce04c70728ee"
+  }
+ },
+ {
+  "id": "Sce04c70728ee",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 321",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "这是好的。",
+  "nearby": {
+   "上段": "Sc70577146e51"
+  }
+ },
+ {
+  "id": "Sa61819361d8a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 324",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "十九、第三层评测：Agent 任务质量",
+  "nearby": {
+   "下段": "Sc70a473171a4"
+  }
+ },
+ {
+  "id": "Sc70a473171a4",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 325",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "对于 SureThing 这种 Agent 产品，不能只评 RAG 问答，还要评任务完成效果。",
+  "nearby": {
+   "上段": "Sa61819361d8a",
+   "下段": "Saf73e4f1020f"
+  }
+ },
+ {
+  "id": "Sb3b3d20c34fb",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 330",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "所以要分三层评：",
+  "nearby": {
+   "下段": "S1419d14bb6db"
+  }
+ },
+ {
+  "id": "S1419d14bb6db",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 331",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. Knowledge RAG 评测",
+  "nearby": {
+   "上段": "Sb3b3d20c34fb"
+  }
+ },
+ {
+  "id": "S5d8e74e08b7f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 335",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "3. Task Outcome 评测"
+ },
+ {
+  "id": "Sad9925a4ece4",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 340",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "二十、RAG 评测集怎么做",
+  "nearby": {
+   "下段": "S3120f4fc704f"
+  }
+ },
+ {
+  "id": "S3120f4fc704f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 341",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "最小可用评测集可以先做 50～100 条 golden questions。",
+  "nearby": {
+   "上段": "Sad9925a4ece4",
+   "下段": "S78fd12e55c9a"
+  }
+ },
+ {
+  "id": "S78fd12e55c9a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 342",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "每条包含：",
+  "nearby": {
+   "上段": "S3120f4fc704f"
+  }
+ },
+ {
+  "id": "S113644581969",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 344",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "需要覆盖：",
+  "nearby": {
+   "下段": "Sec72019bc202"
+  }
+ },
+ {
+  "id": "Sec72019bc202",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 345",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "1. 直接事实问题",
+  "nearby": {
+   "上段": "S113644581969"
+  }
+ },
+ {
+  "id": "Se6f2e301afbf",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 347",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "2. 同义表达问题"
+ },
+ {
+  "id": "S285ebd11ea5f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 349",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "3. 多跳问题"
+ },
+ {
+  "id": "S9f7b3821b3e6",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 358",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "二十一、自动评测 Pipeline",
+  "nearby": {
+   "下段": "S515b008a36b8"
+  }
+ },
+ {
+  "id": "S515b008a36b8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 359",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "实际可以这样跑：",
+  "nearby": {
+   "上段": "S9f7b3821b3e6"
+  }
+ },
+ {
+  "id": "S80370de3b7c2",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 361",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "关键是：",
+  "nearby": {
+   "下段": "S168e6a168656"
+  }
+ },
+ {
+  "id": "S168e6a168656",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 362",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "一定要保存中间过程，不要只保存最终答案。",
+  "nearby": {
+   "上段": "S80370de3b7c2"
+  }
+ },
+ {
+  "id": "Se91f09e04ff2",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 365",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "还是："
+ },
+ {
+  "id": "Sb53135f1728d",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 368",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "二十二、LLM-as-Judge",
+  "nearby": {
+   "下段": "Sb65e3699d60d"
+  }
+ },
+ {
+  "id": "Sb65e3699d60d",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 369",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "可以用另一个模型作为裁判，判断答案质量。",
+  "nearby": {
+   "上段": "Sb53135f1728d",
+   "下段": "S6369faad44c7"
+  }
+ },
+ {
+  "id": "S6369faad44c7",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 370",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "例如评测 prompt：",
+  "nearby": {
+   "上段": "Sb65e3699d60d"
+  }
+ },
+ {
+  "id": "Sd8254e6befad",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 373",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "{  \"faithfulness\": 1,  \"answer_relevance\": 1,  \"hallucination\": false,  \"reason\": \"答案中的30天退款期限可由资料直接支持\"}",
+  "nearby": {
+   "上段": "S20d65f158cc7",
+   "下段": "S2204255c7b75"
+  }
+ },
+ {
+  "id": "S2204255c7b75",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 374",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "但 LLM Judge 不是绝对可靠，所以要：",
+  "nearby": {
+   "上段": "Sd8254e6befad",
+   "下段": "Sba6dd1c5a45f"
+  }
+ },
+ {
+  "id": "Sba6dd1c5a45f",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 375",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "固定 judge prompt固定 judge model抽样人工复核持续收集线上失败样本",
+  "nearby": {
+   "上段": "S2204255c7b75",
+   "下段": "Sb09884bd9e9a"
+  }
+ },
+ {
+  "id": "Sb09884bd9e9a",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 377",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "二十三、RAG 失败类型和修法",
+  "nearby": {
+   "上段": "Sba6dd1c5a45f"
+  }
+ },
+ {
+  "id": "Sc98e40cdefe8",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 379",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "问题可能在：",
+  "nearby": {
+   "下段": "S1c0763c6c413"
+  }
+ },
+ {
+  "id": "S1c0763c6c413",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 380",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "chunkingembedding modelmetadata filterquery rewritehybrid searchreranker",
+  "nearby": {
+   "上段": "Sc98e40cdefe8"
+  }
+ },
+ {
+  "id": "S8e7436540160",
+  "topic": "RAG 系统学习报告",
+  "context": "RAG 系统学习报告 · 段 382",
+  "form": "学习或对话整理稿，仅核对收录主题与内容 · 原文",
+  "text": "调整 chunk 大小增加 overlap更换 embedding model加入 BM25加入 query rewrite加入 reranker优化 metadata"
+ }
+]
