@@ -11,3 +11,4 @@ __pycache__/
 private/
 node_modules/
 functions/leo/catalog-data.mjs
+!dist/me-agent-skill.zip
