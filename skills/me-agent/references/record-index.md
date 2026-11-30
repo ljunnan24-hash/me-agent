@@ -1,6 +1,19 @@
 # 本人资料索引
 
-本机或随包读取优先。每行列出主题、条目数和分片。文件可按编号、情境或正文搜索。
+先把追问补全为前文的对象。先查内容，再按需要查微信语气；读到条目后再回答。
+
+| 对方在问什么 | 先查哪里 | 怎么找原文 |
+| --- | --- | --- |
+| 近况、具体游戏和历史段位 | owner | 最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。 |
+| 产品构思、实习和运营 | experience,writing | 洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。 |
+| 作品、个人原则和自我描述 | writing,experience | 按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。 |
+| 书名、阅读感想和书旁批注 | reading | 按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。 |
+| 真实选择、心态和过去的计划 | journal,writing | 用当时的对象、动作、取舍搜原段，保留想做与做过的区别。 |
+| 微信接话、代回或揣摩语气 | wechat_context,wechat | 用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。 |
+| 自评、假设委托与已整理的日记选择 | self_report / decision / diary_choice | 查主题或题号。模拟委托和性格回答不能当作真实经历。 |
+| 场景歌单、某年歌单、作品和频次 | playlist / music_track / music_best / music_week / music_history | 优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。 |
+| 观影和评分 | film_record / film_unseen / film_rewatch | 先查片名和状态；重看、没看过各有入口。 |
+| 生活节奏与画面 | hour / activity_sample / scene | 问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。 |
 
 ## 微信原话与情境
 
@@ -87,3 +100,68 @@
 - 浏览（16 条） [1–16](memory/activity_sample-a8c81f9-1.json)
 - 游戏（14 条） [1–14](memory/activity_sample-847c5f6-1.json)
 - 音乐（13 条） [1–13](memory/activity_sample-db95142-1.json)
+
+## 本人写作
+
+- 产品构想（31 条） [1–31](memory/writing-01-1.json)
+- 日记里的经历和选择（47 条） [1–47](memory/writing-02-1.json)
+- 自媒体脚本（31 条） [1–31](memory/writing-03-1.json)
+- 自述与个人原则（35 条） [1–35](memory/writing-04-1.json)
+
+## 读书感想与批注
+
+- 《主角》（2 条） [1–2](memory/reading-01-1.json)
+- 《乔布斯传》（1 条） [1–1](memory/reading-02-1.json)
+- 《底层逻辑》（1 条） [1–1](memory/reading-03-1.json)
+- 阅读习惯（1 条） [1–1](memory/reading-04-1.json)
+
+## 微信来信与回复
+
+- 休息与兴趣（351 条） [1–120](memory/wechat_context-01-1.json)、[121–240](memory/wechat_context-01-2.json)、[241–351](memory/wechat_context-01-3.json)
+- 分享东西与回应（298 条） [1–120](memory/wechat_context-02-1.json)、[121–240](memory/wechat_context-02-2.json)、[241–298](memory/wechat_context-02-3.json)
+- 协作与反馈（567 条） [1–120](memory/wechat_context-03-1.json)、[121–240](memory/wechat_context-03-2.json)、[241–360](memory/wechat_context-03-3.json)、[361–480](memory/wechat_context-03-4.json)、[481–567](memory/wechat_context-03-5.json)
+- 学习与工作（470 条） [1–120](memory/wechat_context-04-1.json)、[121–240](memory/wechat_context-04-2.json)、[241–360](memory/wechat_context-04-3.json)、[361–470](memory/wechat_context-04-4.json)
+- 日常接话（2448 条） [1–120](memory/wechat_context-05-1.json)、[121–240](memory/wechat_context-05-2.json)、[241–360](memory/wechat_context-05-3.json)、[361–480](memory/wechat_context-05-4.json)、[481–600](memory/wechat_context-05-5.json)、[601–720](memory/wechat_context-05-6.json)、[721–840](memory/wechat_context-05-7.json)、[841–960](memory/wechat_context-05-8.json)、[961–1080](memory/wechat_context-05-9.json)、[1081–1200](memory/wechat_context-05-10.json)、[1201–1320](memory/wechat_context-05-11.json)、[1321–1440](memory/wechat_context-05-12.json)、[1441–1560](memory/wechat_context-05-13.json)、[1561–1680](memory/wechat_context-05-14.json)、[1681–1800](memory/wechat_context-05-15.json)、[1801–1920](memory/wechat_context-05-16.json)、[1921–2040](memory/wechat_context-05-17.json)、[2041–2160](memory/wechat_context-05-18.json)、[2161–2280](memory/wechat_context-05-19.json)、[2281–2400](memory/wechat_context-05-20.json)、[2401–2448](memory/wechat_context-05-21.json)
+- 朋友接话（663 条） [1–120](memory/wechat_context-06-1.json)、[121–240](memory/wechat_context-06-2.json)、[241–360](memory/wechat_context-06-3.json)、[361–480](memory/wechat_context-06-4.json)、[481–600](memory/wechat_context-06-5.json)、[601–663](memory/wechat_context-06-6.json)
+- 约时间与行程（467 条） [1–120](memory/wechat_context-07-1.json)、[121–240](memory/wechat_context-07-2.json)、[241–360](memory/wechat_context-07-3.json)、[361–467](memory/wechat_context-07-4.json)
+- 讨论选择与意见（151 条） [1–120](memory/wechat_context-08-1.json)、[121–151](memory/wechat_context-08-2.json)
+- 询问进度或求助（133 条） [1–120](memory/wechat_context-09-1.json)、[121–133](memory/wechat_context-09-2.json)
+
+## 本人近况与游戏
+
+- 游戏与段位（2 条） [1–2](memory/owner-01-1.json)
+- 近期在做什么（1 条） [1–1](memory/owner-02-1.json)
+
+## 经历与个人想法
+
+- 个人原则（4 条） [1–4](memory/experience-01-1.json)
+- 产品构想（27 条） [1–27](memory/experience-02-1.json)
+- 偏好与计划（19 条） [1–19](memory/experience-03-1.json)
+- 内容运营复盘（3 条） [1–3](memory/experience-04-1.json)
+- 创业与用户调研（3 条） [1–3](memory/experience-05-1.json)
+- 实习经历（9 条） [1–9](memory/experience-06-1.json)
+- 本人自述（11 条） [1–11](memory/experience-07-1.json)
+
+## 自建与收藏歌单
+
+- 2021 年度歌单（10 条） [1–10](memory/playlist-01-1.json)
+- 2022 年度歌单（10 条） [1–10](memory/playlist-02-1.json)
+- 2024 年度歌单（10 条） [1–10](memory/playlist-03-1.json)
+- 2025 年度歌单（10 条） [1–10](memory/playlist-04-1.json)
+- beat（4 条） [1–4](memory/playlist-05-1.json)
+- best（29 条） [1–29](memory/playlist-06-1.json)
+- cg（1 条） [1–1](memory/playlist-07-1.json)
+- else（47 条） [1–47](memory/playlist-08-1.json)
+- film（25 条） [1–25](memory/playlist-09-1.json)
+- peace（16 条） [1–16](memory/playlist-10-1.json)
+- zhuangb（40 条） [1–40](memory/playlist-11-1.json)
+- 优秀采样（1 条） [1–1](memory/playlist-12-1.json)
+- 健身（14 条） [1–14](memory/playlist-13-1.json)
+- 十年精选辑（19 条） [1–19](memory/playlist-14-1.json)
+- 差一点（1 条） [1–1](memory/playlist-15-1.json)
+- 收藏歌单目录（24 条） [1–24](memory/playlist-16-1.json)
+- 旋律（14 条） [1–14](memory/playlist-17-1.json)
+- 最强大脑（4 条） [1–4](memory/playlist-18-1.json)
+- 游刃有余（1 条） [1–1](memory/playlist-19-1.json)
+- 纯音乐（13 条） [1–13](memory/playlist-20-1.json)
+- 经典老歌（1 条） [1–1](memory/playlist-21-1.json)
