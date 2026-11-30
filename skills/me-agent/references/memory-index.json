@@ -1,10 +1,10 @@
 {
- "version": "leo-0294ea1961789b91",
- "instructions": "先结合上下文还原这次想问的人、作品或选择，用 lookup 选来源。问题跨主题或首次检索无关，用 search 配 kinds 和新的具体关键词，可按编号复查。找表达用微信；找事实优先本人自述、作品和经历，找到证据再按对方语气第一人称回答，只有要原句才逐字给。实习、项目、内容运营、产品草稿、个人计划查 experience；点名运动、场景或年度歌单查 playlist；收藏目录只支持主题。问本人在忙什么、最近做了什么，或想知道具体爱玩哪款游戏、历史段位，查 owner。场景只回答明确关于游戏画面的问题。朋友发来消息、想知道该怎么回，先查 wechat_context。context 是匿名对方的来信、来信节选或来信提到的词，text 才是本人回复；只找到关键词时不用猜具体时间、对象和语气。没有合适情境再用 wechat 核对措辞。问自媒体脚本、个人原则、产品构想，查 writing，优先搜文体和内容里的具体词。数字分身愿景标为可能润色，只取其中的想法，不用它模仿语气或证明已经实现。问读书感想、书名、批注或阅读反思查 reading；书旁本人写的批注和后来在日记里的思考按各自出处来用。没有相应书评就直接说记不准。\n按问题查本人资料：\n近况、具体游戏和历史段位 → owner。最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。\n产品构思、实习和运营 → experience,writing。洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。\n作品、个人原则和自我描述 → writing,experience。按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。\n书名、阅读感想和书旁批注 → reading。按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。\n真实选择、心态和过去的计划 → journal,writing。用当时的对象、动作、取舍搜原段，保留想做与做过的区别。\n微信接话、代回或揣摩语气 → wechat_context,wechat。用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。\n自评、假设委托与已整理的日记选择 → self_report / decision / diary_choice。查主题或题号。模拟委托和性格回答不能当作真实经历。\n场景歌单、某年歌单、作品和频次 → playlist / music_track / music_best / music_week / music_history。优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。\n观影和评分 → film_record / film_unseen / film_rewatch。先查片名和状态；重看、没看过各有入口。\n生活节奏与画面 → hour / activity_sample / scene。问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。\n实习先查 experience 中的同期工作笔记，再查工作复盘和截图复核。按操作、遇到的问题、判断或结果搜；区分当时的记录、后来整理的复盘与简历自述。面试题只说明准备问过什么，旅行整理和愿景稿只取观点。聊成长、习惯也可查给同事的信和感想。\n查某一次选择为什么发生时，先找同一来源的原段。按编号读出的 nearby 给出已开放的相邻段号，可沿编号补上下句。微信配对中，来信在 context，本人发出的文字在 text。多条来信用 ‖ 分隔，群聊可能有不同说话人。检查用途：日记、本人微信可以参考语气；学习清单、工具整理稿、愿景、论文、作品标题和工作复盘只核对选题、构想或当时的记录。定投需区分计划、申请与成交，备注查 experience。听过几遍、专辑、歌曲时长、作品年份和地区查 media_record。设备事件的匿名计数查 device_record，可按应用、时段或时长搜索。整理的数学、英语、技术与经济学习资料另查 study_notes，只说明记录过这些内容。篇名只能说明收录，引用书评查本人批注。",
+ "version": "leo-10b10f3e3edf7768",
+ "instructions": "先结合上下文还原这次想问的人、作品或选择，用 lookup 选来源。问题跨主题或首次检索无关，用 search 配 kinds 和新的具体关键词，可按编号复查。找表达用微信；找事实优先本人自述、作品和经历，找到证据再按对方语气第一人称回答，只有要原句才逐字给。实习、项目、内容运营、产品草稿、个人计划查 experience；点名运动、场景或年度歌单查 playlist；收藏目录只支持主题。问本人在忙什么、最近做了什么，或想知道具体爱玩哪款游戏、历史段位，查 owner。场景只回答明确关于游戏画面的问题。朋友发来消息、想知道该怎么回，先查 wechat_context。context 是匿名对方的来信、来信节选或来信提到的词，text 才是本人回复；只找到关键词时不用猜具体时间、对象和语气。没有合适情境再用 wechat 核对措辞。问自媒体脚本、个人原则、产品构想，查 writing，优先搜文体和内容里的具体词。数字分身愿景标为可能润色，只取其中的想法，不用它模仿语气或证明已经实现。问读书感想、书名、批注或阅读反思查 reading；书旁本人写的批注和后来在日记里的思考按各自出处来用。没有相应书评就直接说记不准。\n按问题查本人资料：\n近况、具体游戏和历史段位 → owner。最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。\n产品构思、实习和运营 → experience,writing。洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。\n作品、个人原则和自我描述 → writing,experience。按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。\n书名、阅读感想和书旁批注 → reading。按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。\n真实选择、心态和过去的计划 → journal,writing。用当时的对象、动作、取舍搜原段，保留想做与做过的区别。\n微信接话、代回或揣摩语气 → wechat_context,wechat。用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。\n自评、假设委托与已整理的日记选择 → self_report / decision / diary_choice。查主题或题号。模拟委托和性格回答不能当作真实经历。\n场景歌单、某年歌单、作品和频次 → playlist / music_track / music_best / music_week / music_history。优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。\n观影和评分 → film_record / film_unseen / film_rewatch。先查片名和状态；重看、没看过各有入口。\n生活节奏与画面 → hour / activity_sample / scene。问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。\n实习先查 experience 中的同期工作笔记，再查工作复盘和截图复核。按操作、遇到的问题、判断或结果搜；区分当时的记录、后来整理的复盘与简历自述。面试题只说明准备问过什么，旅行整理和愿景稿只取观点。聊成长、习惯也可查给同事的信和感想。\n查某一次选择为什么发生时，先找同一来源的原段。按编号读出的 nearby 给出已开放的相邻段号，可沿编号补上下句。微信配对中，来信在 context，本人发出的文字在 text。多条来信用 ‖ 分隔，群聊可能有不同说话人。检查用途：日记、本人微信可以参考语气；学习清单、工具整理稿、愿景、论文、作品标题和工作复盘只核对选题、构想或当时的记录。定投需区分计划、申请与成交，备注查 experience。听过几遍、专辑、歌曲时长、作品年份和地区查 media_record。设备事件的匿名计数查 device_record，可按应用、时段或时长搜索。整理的数学、英语、技术与经济学习资料另查 study_notes，只说明记录过这些内容。篇名只能说明收录，引用书评查本人批注。\n确定本人的偏好须有同主题的本人自述。访谈可以合并表达；当时的构想、对他人的建议、匿名来信、学习整理和书摘应各自保留原归属。未有依据的细节直接说没查到。本人访谈和理想型查 owner；定投初心查 experience。",
  "groups": [
   {
    "kind": "wechat",
-   "count": 15986,
+   "count": 20455,
    "files": [
     "memory/wechat-9109b8a-1.json",
     "memory/wechat-9109b8a-2.json",
@@ -136,12 +136,24 @@
     "memory/wechat-archive-018.json",
     "memory/wechat-archive-019.json",
     "memory/wechat-archive-020.json",
-    "memory/wechat-archive-021.json"
+    "memory/wechat-archive-021.json",
+    "memory/wechat-review-1130-01.json",
+    "memory/wechat-review-1130-02.json",
+    "memory/wechat-review-1130-03.json",
+    "memory/wechat-review-1130-04.json",
+    "memory/wechat-review-1130-05.json",
+    "memory/wechat-review-1130-06.json",
+    "memory/wechat-review-1130-07.json",
+    "memory/wechat-review-1130-08.json",
+    "memory/wechat-review-1130-09.json",
+    "memory/wechat-review-1130-10.json",
+    "memory/wechat-review-1130-11.json",
+    "memory/wechat-review-1130-12.json"
    ]
   },
   {
    "kind": "journal",
-   "count": 1593,
+   "count": 1832,
    "files": [
     "memory/journal-d0cebef-1.json",
     "memory/journal-9109b8a-1.json",
@@ -189,7 +201,8 @@
     "memory/journal-c62ddc2-1.json",
     "memory/journal-a89e823-1.json",
     "memory/journal-archive-001.json",
-    "memory/journal-archive-002.json"
+    "memory/journal-archive-002.json",
+    "memory/journal-review-1130-01.json"
    ]
   },
   {
@@ -236,7 +249,7 @@
   },
   {
    "kind": "writing",
-   "count": 256,
+   "count": 829,
    "files": [
     "memory/writing-01-1.json",
     "memory/writing-02-1.json",
@@ -244,7 +257,9 @@
     "memory/writing-04-1.json",
     "memory/writing-source-01.json",
     "memory/writing-source-02.json",
-    "memory/writing-archive-001.json"
+    "memory/writing-archive-001.json",
+    "memory/writing-review-1130-01.json",
+    "memory/writing-review-1130-02.json"
    ]
   },
   {
@@ -261,7 +276,7 @@
   },
   {
    "kind": "wechat_context",
-   "count": 8756,
+   "count": 13234,
    "files": [
     "memory/wechat_context-01-1.json",
     "memory/wechat_context-01-2.json",
@@ -338,20 +353,33 @@
     "memory/wechat_context-archive-015.json",
     "memory/wechat_context-archive-016.json",
     "memory/wechat_context-archive-017.json",
-    "memory/wechat_context-archive-018.json"
+    "memory/wechat_context-archive-018.json",
+    "memory/wechat_context-review-1130-01.json",
+    "memory/wechat_context-review-1130-02.json",
+    "memory/wechat_context-review-1130-03.json",
+    "memory/wechat_context-review-1130-04.json",
+    "memory/wechat_context-review-1130-05.json",
+    "memory/wechat_context-review-1130-06.json",
+    "memory/wechat_context-review-1130-07.json",
+    "memory/wechat_context-review-1130-08.json",
+    "memory/wechat_context-review-1130-09.json",
+    "memory/wechat_context-review-1130-10.json",
+    "memory/wechat_context-review-1130-11.json",
+    "memory/wechat_context-review-1130-12.json"
    ]
   },
   {
    "kind": "owner",
-   "count": 3,
+   "count": 11,
    "files": [
     "memory/owner-01-1.json",
-    "memory/owner-02-1.json"
+    "memory/owner-02-1.json",
+    "memory/owner-review-1130-01.json"
    ]
   },
   {
    "kind": "experience",
-   "count": 1584,
+   "count": 1605,
    "files": [
     "memory/experience-01-1.json",
     "memory/experience-02-1.json",
@@ -385,7 +413,8 @@
     "memory/experience-archive-007.json",
     "memory/experience-archive-008.json",
     "memory/experience-archive-009.json",
-    "memory/experience-archive-010.json"
+    "memory/experience-archive-010.json",
+    "memory/experience-review-1130-01.json"
    ]
   },
   {
@@ -417,7 +446,7 @@
   },
   {
    "kind": "study_notes",
-   "count": 1683,
+   "count": 3180,
    "files": [
     "memory/study_notes-archive-001.json",
     "memory/study_notes-archive-002.json",
@@ -430,7 +459,11 @@
     "memory/study_notes-archive-009.json",
     "memory/study_notes-archive-010.json",
     "memory/study_notes-archive-011.json",
-    "memory/study_notes-archive-012.json"
+    "memory/study_notes-archive-012.json",
+    "memory/study_notes-review-1130-01.json",
+    "memory/study_notes-review-1130-02.json",
+    "memory/study_notes-review-1130-03.json",
+    "memory/study_notes-review-1130-04.json"
    ]
   },
   {
@@ -541,6 +574,11 @@
    "intent": "阶段计划、求职、定投与毕业设计",
    "sources": "experience,writing,journal",
    "use": "按原件中的阶段、备注、题材或决定理由查同源相邻段。"
+  },
+  {
+   "intent": "理想型、外形与相处期待",
+   "sources": "owner",
+   "use": "确定本人的偏好须有同主题的本人自述。访谈可以合并表达；当时的构想、对他人的建议、匿名来信、学习整理和书摘应各自保留原归属。未有依据的细节直接说没查到。本人访谈和理想型查 owner；定投初心查 experience。"
   }
  ]
 }
