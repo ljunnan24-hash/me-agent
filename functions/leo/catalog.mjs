@@ -1,5 +1,7 @@
 import data from "./catalog-data.mjs";
 
+import {searchMemory} from "./memory.mjs";
+
 const songCatalog = new Map();
 for (const [name, artist] of [...data.best, ...data.week, ...data.history, ...data.hearts]) {
   const key = name.toLowerCase();
@@ -13,7 +15,8 @@ const affinity = row => {
 const movies = [...data.movies].sort((left, right) =>
   (right.评分 ?? 0) - (left.评分 ?? 0) || affinity(right) - affinity(left));
 
-export function lookup({kind, title, genre, exclude_genres, hour, rank, record_id}, scene) {
+export function lookup({kind, title, genre, exclude_genres, hour, rank, record_id, query}, scene) {
+  if (Object.hasOwn(data.memory, kind)) return searchMemory(data.memory, {kind, record_id, query, title});
   const name = String(title ?? "").trim().replace(/^《|》$/g, "").toLowerCase();
   if (kind === "decision" || kind === "diary_choice") {
     const source = kind === "decision" ? "假设委托 · 本人答复" : "日记选择 · 整理记录";

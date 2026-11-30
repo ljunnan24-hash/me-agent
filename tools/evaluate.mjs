@@ -6,7 +6,7 @@ const groups = JSON.parse(await read("public/comparison.json"));
 const approved = await read("skills/me-agent/references/self-report.md");
 const values = groups.find(g => g.key === "values");
 const publicRows = approved.split("\n").filter(line => /^\| .* \| (对|不对) \|$/.test(line));
-assert.equal(values.items.length, 92);
+assert.equal(values.items.length, 100);
 assert.deepEqual(new Set(values.items.map(r => `| ${r.theme} | ${r.title} | ${r.human} |`)), new Set(publicRows));
 assert.deepEqual([values.hits, values.controlHits, values.examTotal], [74,71,100]);
 for (const g of groups) {
