@@ -1,6 +1,6 @@
 {
- "version": "leo-81166200db905949",
- "instructions": "先结合上下文还原这次想问的人、作品或选择，用 lookup 选来源。问题跨主题或首次检索无关，用 search 配 kinds 和新的具体关键词，可按编号复查。找表达用微信；找事实优先本人自述、作品和经历，找到证据再按对方语气第一人称回答，只有要原句才逐字给。实习、项目、内容运营、产品草稿、个人计划查 experience；点名运动、场景或年度歌单查 playlist；收藏目录只支持主题。问本人在忙什么、最近做了什么，或想知道具体爱玩哪款游戏、历史段位，查 owner。场景只回答明确关于游戏画面的问题。朋友发来消息、想知道该怎么回，先查 wechat_context。context 是匿名对方的来信、来信节选或来信提到的词，text 才是本人回复；只找到关键词时不用猜具体时间、对象和语气。没有合适情境再用 wechat 核对措辞。问自媒体脚本、个人原则、产品构想，查 writing，优先搜文体和内容里的具体词。数字分身愿景标为可能润色，只取其中的想法，不用它模仿语气或证明已经实现。问读书感想、书名、批注或阅读反思查 reading；书旁本人写的批注和后来在日记里的思考按各自出处来用。没有相应书评就直接说记不准。\n按问题查本人资料：\n近况、具体游戏和历史段位 → owner。最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。\n产品构思、实习和运营 → experience,writing。洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。\n作品、个人原则和自我描述 → writing,experience。按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。\n书名、阅读感想和书旁批注 → reading。按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。\n真实选择、心态和过去的计划 → journal,writing。用当时的对象、动作、取舍搜原段，保留想做与做过的区别。\n微信接话、代回或揣摩语气 → wechat_context,wechat。用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。\n自评、假设委托与已整理的日记选择 → self_report / decision / diary_choice。查主题或题号。模拟委托和性格回答不能当作真实经历。\n场景歌单、某年歌单、作品和频次 → playlist / music_track / music_best / music_week / music_history。优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。\n观影和评分 → film_record / film_unseen / film_rewatch。先查片名和状态；重看、没看过各有入口。\n生活节奏与画面 → hour / activity_sample / scene。问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。",
+ "version": "leo-b9fc652b4e38c02f",
+ "instructions": "先结合上下文还原这次想问的人、作品或选择，用 lookup 选来源。问题跨主题或首次检索无关，用 search 配 kinds 和新的具体关键词，可按编号复查。找表达用微信；找事实优先本人自述、作品和经历，找到证据再按对方语气第一人称回答，只有要原句才逐字给。实习、项目、内容运营、产品草稿、个人计划查 experience；点名运动、场景或年度歌单查 playlist；收藏目录只支持主题。问本人在忙什么、最近做了什么，或想知道具体爱玩哪款游戏、历史段位，查 owner。场景只回答明确关于游戏画面的问题。朋友发来消息、想知道该怎么回，先查 wechat_context。context 是匿名对方的来信、来信节选或来信提到的词，text 才是本人回复；只找到关键词时不用猜具体时间、对象和语气。没有合适情境再用 wechat 核对措辞。问自媒体脚本、个人原则、产品构想，查 writing，优先搜文体和内容里的具体词。数字分身愿景标为可能润色，只取其中的想法，不用它模仿语气或证明已经实现。问读书感想、书名、批注或阅读反思查 reading；书旁本人写的批注和后来在日记里的思考按各自出处来用。没有相应书评就直接说记不准。\n按问题查本人资料：\n近况、具体游戏和历史段位 → owner。最近在忙什么 → 近期在做什么；自走棋 → 云顶之弈。复核日期和历史段位。\n产品构思、实习和运营 → experience,writing。洗碗不切歌 → 音乐推荐算法、留存时长；起号 → 小红书、内容运营；测量 → 计量实习。\n作品、个人原则和自我描述 → writing,experience。按文章名或题材找正文。愿景稿只取构想，复盘整理稿只取经历。\n书名、阅读感想和书旁批注 → reading。按书名加主题词。区分本人批注、日记读后感；不把收藏的书摘说成自己的意见。\n真实选择、心态和过去的计划 → journal,writing。用当时的对象、动作、取舍搜原段，保留想做与做过的区别。\n微信接话、代回或揣摩语气 → wechat_context,wechat。用来信中的动作或话题先找配对，再找短句。正文才是屋主说的话；来信关键词只用来定位。\n自评、假设委托与已整理的日记选择 → self_report / decision / diary_choice。查主题或题号。模拟委托和性格回答不能当作真实经历。\n场景歌单、某年歌单、作品和频次 → playlist / music_track / music_best / music_week / music_history。优先点名的榜单或歌单，区分收录和播放。收藏目录没有逐首清单。\n观影和评分 → film_record / film_unseen / film_rewatch。先查片名和状态；重看、没看过各有入口。\n生活节奏与画面 → hour / activity_sample / scene。问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。\n实习先查 experience 中的同期工作笔记，再查工作复盘和截图复核。按操作、遇到的问题、判断或结果搜；区分当时的记录、后来整理的复盘与简历自述。面试题只说明准备问过什么，旅行整理和愿景稿只取观点。聊成长、习惯也可查给同事的信和感想。",
  "groups": [
   {
    "kind": "wechat",
@@ -213,27 +213,30 @@
   },
   {
    "kind": "writing",
-   "count": 144,
+   "count": 178,
    "files": [
     "memory/writing-01-1.json",
     "memory/writing-02-1.json",
     "memory/writing-03-1.json",
-    "memory/writing-04-1.json"
+    "memory/writing-04-1.json",
+    "memory/writing-source-01.json",
+    "memory/writing-source-02.json"
    ]
   },
   {
    "kind": "reading",
-   "count": 5,
+   "count": 7,
    "files": [
     "memory/reading-01-1.json",
     "memory/reading-02-1.json",
     "memory/reading-03-1.json",
-    "memory/reading-04-1.json"
+    "memory/reading-04-1.json",
+    "memory/reading-source-01.json"
    ]
   },
   {
    "kind": "wechat_context",
-   "count": 5548,
+   "count": 6069,
    "files": [
     "memory/wechat_context-01-1.json",
     "memory/wechat_context-01-2.json",
@@ -284,7 +287,15 @@
     "memory/wechat_context-08-1.json",
     "memory/wechat_context-08-2.json",
     "memory/wechat_context-09-1.json",
-    "memory/wechat_context-09-2.json"
+    "memory/wechat_context-09-2.json",
+    "memory/wechat_context-source-01.json",
+    "memory/wechat_context-source-02.json",
+    "memory/wechat_context-source-03.json",
+    "memory/wechat_context-source-04.json",
+    "memory/wechat_context-source-05.json",
+    "memory/wechat_context-source-06.json",
+    "memory/wechat_context-source-07.json",
+    "memory/wechat_context-source-08.json"
    ]
   },
   {
@@ -297,7 +308,7 @@
   },
   {
    "kind": "experience",
-   "count": 76,
+   "count": 228,
    "files": [
     "memory/experience-01-1.json",
     "memory/experience-02-1.json",
@@ -305,7 +316,23 @@
     "memory/experience-04-1.json",
     "memory/experience-05-1.json",
     "memory/experience-06-1.json",
-    "memory/experience-07-1.json"
+    "memory/experience-07-1.json",
+    "memory/experience-source-01.json",
+    "memory/experience-source-02.json",
+    "memory/experience-source-03.json",
+    "memory/experience-source-04.json",
+    "memory/experience-source-05.json",
+    "memory/experience-source-06.json",
+    "memory/experience-source-07.json",
+    "memory/experience-source-08.json",
+    "memory/experience-source-09.json",
+    "memory/experience-source-10.json",
+    "memory/experience-source-11.json",
+    "memory/experience-source-12.json",
+    "memory/experience-source-13.json",
+    "memory/experience-source-14.json",
+    "memory/experience-source-15.json",
+    "memory/experience-source-16.json"
    ]
   },
   {
@@ -386,6 +413,11 @@
    "intent": "生活节奏与画面",
    "sources": "hour / activity_sample / scene",
    "use": "问平常用哪类设备查小时汇总及样本。只有在问画面中的角色时才用 scene。"
+  },
+  {
+   "intent": "工作过程、求职、成长和旅行思考",
+   "sources": "experience,writing,reading",
+   "use": "实习先查 experience 中的同期工作笔记，再查工作复盘和截图复核。按操作、遇到的问题、判断或结果搜；区分当时的记录、后来整理的复盘与简历自述。面试题只说明准备问过什么，旅行整理和愿景稿只取观点。聊成长、习惯也可查给同事的信和感想。"
   }
  ]
 }
