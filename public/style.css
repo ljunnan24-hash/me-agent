@@ -1356,9 +1356,8 @@ dialog::backdrop {
 .visit-head, .exam-header, .exam-pager { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .visit-head { margin-bottom: 5px; }
 .visit-head h3 { margin: 0; font-size: .83rem; }
-.visit-refresh, #ask-reason { color: #3d634a; font-size: .78rem; }
+.visit-refresh { color: #3d634a; font-size: .78rem; }
 .visit-refresh { padding: 4px 2px; }
-#ask-reason { text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
 .visit-questions { display: grid; gap: 4px; }
 .visit-questions button {
   border: 1px solid #b7c7aa; border-radius: 7px; padding: 5px 8px; background: #eff3e4;
