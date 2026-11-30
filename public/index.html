@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#203f35" />
+    <title>分身的家 · ME.AGENT</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="mast-inner">
+        <div class="brand">
+          <img src="/favicon.svg" alt="" />
+          <div>
+            <span class="wordmark">ME.AGENT</span>
+            <h1>分身的家</h1>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="sound" class="tool" aria-pressed="false">
+            <i data-icon="mute"></i><span>音效关</span></button
+          ><button id="help" class="tool"><i data-icon="help"></i><span>怎么玩</span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="compare-cta" aria-labelledby="compare-cta-title">
+        <div class="compare-copy">
+          <i data-icon="compare"></i>
+          <div>
+            <strong id="compare-cta-title">和 Leo 本人对照</strong>
+            <p>人格与价值观 100 题 · 委托决策 6 题 · 早期日记 16 题</p>
+          </div>
+        </div>
+        <button id="compare-open" type="button" disabled>逐题对照</button>
+      </section>
+      <div class="columns">
+        <section aria-label="小屋与活动" class="world-column">
+          <div class="map-card">
+            <div class="view-header">
+              <div class="view-title">
+                <i data-icon="house"></i>
+                <h2>小屋全景</h2>
+              </div>
+              <div class="map-tools">
+                <button class="view-button" id="stations" aria-pressed="false">活动入口</button>
+                <button class="view-button" id="zoom" aria-pressed="false">放大视野</button>
+              </div>
+            </div>
+            <div id="viewport">
+              <div id="map">
+                <canvas
+                  id="scene"
+                  width="480"
+                  height="300"
+                  tabindex="0"
+                  aria-label="小屋地图，点击房间即可走动，点击 Leo 聊天。方向键移动访客，回车和 Leo 聊天。"
+                ></canvas>
+                <div id="labels"></div>
+                <div id="station-labels" hidden></div>
+                <button id="host-tag" aria-label="和地图上的 Leo 聊天">Leo</button>
+              </div>
+              <output id="inspection" hidden></output>
+              <div class="time-hud">
+                <i id="sky-icon" data-icon="sun"></i>
+                <div><span id="sky">上午</span><strong id="clock">09:15</strong></div>
+              </div>
+            </div>
+            <div class="map-toolbar">
+              <div class="guest-loc">
+                <i data-icon="walk"></i><span id="guest-status">你在院门口</span>
+              </div>
+              <div class="map-actions">
+                <button id="enter"><i data-icon="enter"></i><span>进屋走走</span></button
+                ><button id="talk"><i data-icon="chat"></i>找 Leo 聊天</button>
+              </div>
+            </div>
+          </div>
+          <section class="schedule-card">
+            <div class="schedule-head">
+              <div class="timeline-heading">
+                <i data-icon="clock"></i>
+                <h2>屋内活动</h2>
+              </div>
+              <div class="time-controls">
+                <button id="next-choice" disabled>正在想…</button>
+                <select id="period" aria-label="切换模拟时段">
+                  <option value="">换个时段</option>
+                  <option value="09:15">早上</option>
+                  <option value="12:25">中午</option>
+                  <option value="15:00">下午</option>
+                  <option value="20:30">晚上</option>
+                  <option value="00:10">深夜</option>
+                </select>
+                <button id="speed" aria-label="切换模拟时间速度">1×</button
+                ><button id="pause" aria-label="暂停模拟时间" title="暂停模拟时间">
+                  <i data-icon="pause"></i>
+                </button>
+              </div>
+            </div>
+            <div id="schedule" aria-label="Leo 的活动入口"></div>
+            <p id="round-reason" class="round-reason" aria-live="polite" hidden></p>
+            <details id="choice-history">
+              <summary>Leo 的选择</summary>
+              <ol id="choices" aria-label="最近五次选择"></ol>
+            </details>
+          </section>
+        </section>
+        <section class="chat-card" id="chat" aria-labelledby="chat-title">
+          <div class="chat-head">
+            <div class="view-title">
+              <i data-icon="chat"></i>
+              <h2 id="chat-title">和 Leo 聊聊</h2>
+            </div>
+            <button id="reset" disabled title="重新开始对话">重新聊</button>
+          </div>
+          <div class="resident">
+            <canvas
+              class="portrait"
+              id="portrait"
+              width="40"
+              height="40"
+              aria-label="Leo 戴着耳机的头像"
+            ></canvas>
+            <div>
+              <strong id="resident-name">Leo</strong>
+              <div class="resident-state">
+                <i data-icon="pin"></i><span id="resident-status">厨房 · 在想下一步</span>
+              </div>
+              <button id="ask-reason" type="button" hidden>为什么这么选？</button>
+            </div>
+          </div>
+          <div id="messages" role="log" aria-label="对话" aria-live="polite">
+            <div class="greeting">
+              <span class="note-label">Leo 的留言</span>
+              <p>门开着呢，进来坐坐。</p>
+              <div class="pixel-flower" aria-hidden="true">✿</div>
+            </div>
+          </div>
+          <div class="chat-bottom">
+            <section id="visit" aria-labelledby="visit-title" hidden>
+              <div class="visit-head">
+                <h3 id="visit-title">问 Leo 一个问题</h3>
+                <button type="button" class="visit-refresh" aria-label="换一批问题">换一批 ↻</button>
+              </div>
+              <div class="visit-questions"></div>
+            </section>
+            <form id="composer">
+              <label class="sr-only" for="question">给 Leo 发消息</label
+              ><textarea
+                rows="2"
+                maxlength="1600"
+                id="question"
+                placeholder="和 Leo 说句话…"
+                required
+              ></textarea
+              ><button id="send" type="submit" aria-label="发送消息" disabled>
+                <i data-icon="send"></i>
+              </button>
+            </form>
+            <div class="chat-foot">
+              <button id="chat-compare" type="button" class="compare-link" disabled>
+                <i data-icon="compare"></i>和 Leo 本人对照
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog id="compare-dialog" aria-labelledby="compare-dialog-title">
+      <div class="dialog-title">
+        <h2 id="compare-dialog-title">和 Leo 本人对照</h2>
+        <button aria-label="关闭对照" id="close-compare" type="button">
+          <i data-icon="close"></i>
+        </button>
+      </div>
+      <div id="compare-scores" class="score-strip" role="group" aria-label="选择评测"></div>
+      <div id="case-panel"></div>
+    </dialog>
+    <dialog id="guide">
+      <div class="dialog-title">
+        <h2>怎么玩</h2>
+        <button aria-label="关闭" id="close-help"><i data-icon="close"></i></button>
+      </div>
+      <div class="guide-line">
+        <i data-icon="walk"></i>
+        <div>
+          <strong>走进小屋</strong>
+          <p>点房间名或地面，戴紫帽的访客会走过去。点地图后，也能用方向键移动。</p>
+        </div>
+      </div>
+      <div class="guide-line">
+        <i data-icon="clock"></i>
+        <div>
+          <strong>看 Leo 的一天</strong>
+          <p>
+            Leo 会按自己的习惯和刚做过的事选择下一步。点活动可以走到对应物件旁；点「让 Leo 再选」可以提前看下一次决定。换时段会从新的模拟情境开始。
+          </p>
+        </div>
+      </div>
+      <div class="guide-line">
+        <i data-icon="chat"></i>
+        <div>
+          <strong>说说话</strong>
+          <p>
+            聊天框上方可以换一批问题。点一道，Leo 就会回答。也可以在输入框里接着问。
+          </p>
+        </div>
+      </div>
+      <div class="guide-line">
+        <i data-icon="compare"></i>
+        <div>
+          <strong>和 Leo 本人对照</strong>
+          <p>
+            点「逐题对照」，选择一类评测，再点题目查看 Leo、分身和无档案对照的回答。
+          </p>
+        </div>
+      </div>
+      <button id="got-it">回到小屋</button>
+    </dialog>
+    <noscript>请开启 JavaScript 进入小屋。</noscript>
+  </body>
+</html>
